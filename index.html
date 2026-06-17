@@ -1,0 +1,3228 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<meta name="description" content="Slimani Precision Consulting (SPC) – International advisory firm delivering precision strategy, legal, compliance, governance, finance, digital transformation, HR, and sector-specific consulting services to businesses, investors, and governments worldwide."/>
+<meta name="keywords" content="consulting, legal advisory, compliance, governance, strategy, finance, digital transformation, international consulting, SPC"/>
+<meta property="og:title" content="Slimani Precision Consulting | Precision. Strategy. Growth."/>
+<meta property="og:description" content="SPC delivers 2,000+ specialized consulting services across 11 professional divisions to businesses, investors, institutions, and governments globally."/>
+<title>Slimani Precision Consulting | Precision. Strategy. Growth.</title>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CUSTOMIZATION VARIABLES — Edit anything in :root to rebrand
+     ════════════════════════════════════════════════════════ -->
+<style>
+:root {
+  /* ── BRAND COLORS ────────────────────────────────── */
+  --c-navy:       #071525;   /* Deepest background / primary dark */
+  --c-blue-dark:  #0D2547;   /* Secondary dark shade              */
+  --c-blue:       #1A4DB8;   /* Primary brand blue                */
+  --c-blue-mid:   #2563D4;   /* Hover / active blue               */
+  --c-blue-light: #3B82F6;   /* Accent light blue                 */
+  --c-gold:       #B8975A;   /* Premium gold accent               */
+  --c-gold-light: #D4AF6A;   /* Gold hover                        */
+  --c-silver:     #A8B8D0;   /* Silver text / borders             */
+  --c-platinum:   #EEF2F8;   /* Light background section          */
+  --c-white:      #FFFFFF;
+  --c-text:       #1A2332;   /* Body text                         */
+  --c-text-mid:   #4B5B72;   /* Secondary text                    */
+  --c-text-light: #7A8CA0;   /* Tertiary text                     */
+  --c-border:     #D8E2F0;   /* Default border                    */
+  --c-success:    #16A34A;
+  --c-error:      #DC2626;
+
+  /* ── TYPOGRAPHY ──────────────────────────────────── */
+  --font-display: 'Playfair Display', Georgia, serif;   /* Headings */
+  --font-body:    'Inter', system-ui, sans-serif;        /* Body     */
+  --font-mono:    'JetBrains Mono', 'Courier New', mono; /* Stats    */
+
+  /* ── SPACING & RADIUS ────────────────────────────── */
+  --radius-sm:  6px;
+  --radius-md:  12px;
+  --radius-lg:  20px;
+  --radius-xl:  32px;
+  --section-pad: 100px 0;
+  --container:  1260px;
+
+  /* ── SHADOWS ─────────────────────────────────────── */
+  --shadow-sm:  0 2px 8px rgba(7,21,37,.08);
+  --shadow-md:  0 8px 32px rgba(7,21,37,.14);
+  --shadow-lg:  0 20px 60px rgba(7,21,37,.18);
+  --shadow-blue: 0 8px 32px rgba(26,77,184,.28);
+
+  /* ── TRANSITIONS ─────────────────────────────────── */
+  --trans-fast: 0.18s cubic-bezier(.4,0,.2,1);
+  --trans-mid:  0.32s cubic-bezier(.4,0,.2,1);
+
+  /* ── LOGO / COMPANY ──────────────────────────────── */
+  --company-name:    "SLIMANI PRECISION CONSULTING";
+  --company-abbr:    "SPC";
+  --company-tagline: "Precision. Strategy. Growth.";
+}
+
+/* ── DARK MODE ──────────────────────────────────────── */
+[data-theme="dark"] {
+  --c-platinum:   #0D1A2A;
+  --c-white:      #0A1628;
+  --c-text:       #E8EEF8;
+  --c-text-mid:   #A8B8D0;
+  --c-text-light: #6B7F97;
+  --c-border:     #1E3050;
+  --c-silver:     #5A7090;
+  --shadow-sm:    0 2px 8px rgba(0,0,0,.3);
+  --shadow-md:    0 8px 32px rgba(0,0,0,.45);
+  --shadow-lg:    0 20px 60px rgba(0,0,0,.55);
+}
+</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+<style>
+/* ══════════════════════════════════════════════════════════
+   BASE RESET & GLOBALS
+══════════════════════════════════════════════════════════ */
+*, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; font-size:16px; }
+body {
+  font-family: var(--font-body);
+  color: var(--c-text);
+  background: var(--c-white);
+  line-height:1.65;
+  overflow-x:hidden;
+  transition: background var(--trans-mid), color var(--trans-mid);
+}
+img { max-width:100%; display:block; }
+a { color:inherit; text-decoration:none; }
+button { cursor:pointer; font-family:inherit; }
+ul { list-style:none; }
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.section { padding: var(--section-pad); }
+.section-alt { background: var(--c-platinum); }
+
+/* ── TYPOGRAPHY ─────────────────────────────────────── */
+.display-xl {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+.display-lg {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.5vw, 3rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+}
+.display-md {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+  font-weight: 600;
+  line-height: 1.22;
+}
+.section-label {
+  font-size: .72rem;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--c-gold);
+  margin-bottom: 14px;
+  display:block;
+}
+.section-title { margin-bottom: 16px; }
+.section-subtitle {
+  font-size: 1.05rem;
+  color: var(--c-text-mid);
+  max-width: 560px;
+  line-height:1.7;
+}
+
+/* ── BUTTONS ─────────────────────────────────────────── */
+.btn {
+  display: inline-flex; align-items:center; gap:8px;
+  padding: 13px 28px;
+  font-size: .95rem; font-weight:600;
+  border-radius: var(--radius-sm);
+  border: 2px solid transparent;
+  transition: all var(--trans-fast);
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--c-blue);
+  color: var(--c-white);
+  border-color: var(--c-blue);
+}
+.btn-primary:hover {
+  background: var(--c-blue-mid);
+  border-color: var(--c-blue-mid);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-blue);
+}
+.btn-outline {
+  background: transparent;
+  color: var(--c-white);
+  border-color: rgba(255,255,255,.5);
+}
+.btn-outline:hover {
+  background: rgba(255,255,255,.12);
+  border-color: var(--c-white);
+}
+.btn-gold {
+  background: var(--c-gold);
+  color: var(--c-navy);
+  border-color: var(--c-gold);
+  font-weight:700;
+}
+.btn-gold:hover {
+  background: var(--c-gold-light);
+  border-color: var(--c-gold-light);
+  transform:translateY(-1px);
+  box-shadow: 0 8px 28px rgba(184,151,90,.35);
+}
+.btn-sm { padding: 9px 20px; font-size:.85rem; }
+.btn-lg { padding: 17px 38px; font-size:1.05rem; }
+
+/* ── CARDS ───────────────────────────────────────────── */
+.card {
+  background: var(--c-white);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  padding: 32px;
+  transition: all var(--trans-mid);
+  position:relative;
+  overflow:hidden;
+}
+.card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-3px);
+  border-color: var(--c-blue-light);
+}
+.card::before {
+  content:'';
+  position:absolute; top:0; left:0; right:0; height:3px;
+  background: linear-gradient(90deg, var(--c-blue), var(--c-gold));
+  transform: scaleX(0);
+  transform-origin:left;
+  transition: transform var(--trans-mid);
+}
+.card:hover::before { transform:scaleX(1); }
+
+/* ── GRID UTILITIES ─────────────────────────────────── */
+.grid-2 { display:grid; grid-template-columns:repeat(2,1fr); gap:28px; }
+.grid-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+.grid-4 { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
+
+/* ── BADGE ───────────────────────────────────────────── */
+.badge {
+  display:inline-flex; align-items:center; gap:5px;
+  padding:4px 12px;
+  font-size:.72rem; font-weight:700; letter-spacing:.06em;
+  border-radius:100px;
+  text-transform:uppercase;
+}
+.badge-blue { background:rgba(26,77,184,.12); color:var(--c-blue); }
+.badge-gold { background:rgba(184,151,90,.15); color:var(--c-gold); }
+
+/* ── DIVIDER ─────────────────────────────────────────── */
+.gold-line {
+  width:56px; height:3px;
+  background:linear-gradient(90deg,var(--c-gold),var(--c-gold-light));
+  border-radius:2px;
+  margin:16px 0 28px;
+}
+
+/* ── PAGE NAV ────────────────────────────────────────── */
+.page { display:none; }
+.page.active { display:block; }
+
+/* ══════════════════════════════════════════════════════════
+   NAVIGATION
+══════════════════════════════════════════════════════════ */
+.navbar {
+  position:fixed; top:0; left:0; right:0; z-index:1000;
+  height:72px;
+  background: rgba(7,21,37,.94);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+  transition: all var(--trans-mid);
+}
+.navbar.scrolled {
+  height:62px;
+  background: rgba(7,21,37,.98);
+  box-shadow: 0 4px 30px rgba(0,0,0,.4);
+}
+.nav-inner {
+  max-width:var(--container);
+  margin:0 auto; padding:0 24px;
+  height:100%;
+  display:flex; align-items:center; justify-content:space-between;
+}
+.nav-logo {
+  display:flex; align-items:center; gap:12px; cursor:pointer;
+}
+.nav-logo-icon {
+  width:42px; height:42px;
+  background: linear-gradient(135deg,var(--c-blue),var(--c-blue-mid));
+  border-radius:8px;
+  display:flex; align-items:center; justify-content:center;
+  position:relative; overflow:hidden;
+}
+.nav-logo-icon::before {
+  content:'';
+  position:absolute; inset:0;
+  background: linear-gradient(135deg,transparent 50%,rgba(184,151,90,.35) 50%);
+}
+.nav-logo-icon span {
+  font-family:var(--font-display);
+  font-size:1.1rem; font-weight:700;
+  color:#fff; position:relative; z-index:1;
+}
+.nav-logo-text { line-height:1.2; }
+.nav-logo-main {
+  font-family:var(--font-body);
+  font-size:.78rem; font-weight:700;
+  letter-spacing:.12em;
+  color:var(--c-white); text-transform:uppercase;
+}
+.nav-logo-tagline {
+  font-size:.65rem; color:var(--c-gold);
+  letter-spacing:.06em;
+}
+.nav-links {
+  display:flex; align-items:center; gap:4px;
+}
+.nav-link {
+  padding:8px 14px;
+  font-size:.82rem; font-weight:500;
+  color:rgba(255,255,255,.75);
+  border-radius:6px;
+  transition:all var(--trans-fast);
+  cursor:pointer;
+  white-space:nowrap;
+}
+.nav-link:hover, .nav-link.active {
+  color:var(--c-white);
+  background:rgba(255,255,255,.08);
+}
+.nav-link.active { color:var(--c-gold); }
+.nav-actions {
+  display:flex; align-items:center; gap:12px;
+}
+.nav-search {
+  width:32px; height:32px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:6px;
+  display:flex; align-items:center; justify-content:center;
+  cursor:pointer; color:rgba(255,255,255,.7);
+  transition:all var(--trans-fast);
+}
+.nav-search:hover { background:rgba(255,255,255,.15); color:#fff; }
+.lang-switcher {
+  display:flex; gap:2px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:6px; padding:3px;
+}
+.lang-btn {
+  padding:3px 8px;
+  font-size:.7rem; font-weight:600;
+  color:rgba(255,255,255,.6);
+  border:none; background:none;
+  border-radius:4px;
+  transition:all var(--trans-fast);
+}
+.lang-btn.active {
+  background:var(--c-blue);
+  color:#fff;
+}
+.theme-toggle {
+  width:32px; height:32px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:6px;
+  display:flex; align-items:center; justify-content:center;
+  cursor:pointer; color:rgba(255,255,255,.7);
+  font-size:.9rem;
+  transition:all var(--trans-fast);
+}
+.theme-toggle:hover { background:rgba(255,255,255,.15); color:#fff; }
+.hamburger {
+  display:none;
+  width:32px; height:32px;
+  background:none; border:none;
+  color:#fff; font-size:1.3rem;
+  cursor:pointer;
+}
+.mobile-menu {
+  display:none;
+  position:fixed; top:72px; left:0; right:0; bottom:0;
+  background:var(--c-navy);
+  z-index:999;
+  padding:20px;
+  overflow-y:auto;
+}
+.mobile-menu.open { display:flex; flex-direction:column; gap:4px; }
+.mobile-link {
+  padding:14px 16px;
+  font-size:1rem; font-weight:500;
+  color:rgba(255,255,255,.8);
+  border-radius:8px; cursor:pointer;
+  transition:all var(--trans-fast);
+}
+.mobile-link:hover { background:rgba(255,255,255,.08); color:#fff; }
+
+/* ══════════════════════════════════════════════════════════
+   HERO SECTION
+══════════════════════════════════════════════════════════ */
+.hero {
+  min-height:100vh;
+  background: var(--c-navy);
+  position:relative; overflow:hidden;
+  display:flex; align-items:center;
+  padding-top:72px;
+}
+.hero-canvas {
+  position:absolute; inset:0; pointer-events:none;
+}
+.hero-grid {
+  position:absolute; inset:0;
+  background-image:
+    linear-gradient(rgba(26,77,184,.06) 1px, transparent 1px),
+    linear-gradient(90deg,rgba(26,77,184,.06) 1px,transparent 1px);
+  background-size:60px 60px;
+}
+.hero-glow-1 {
+  position:absolute; top:-200px; right:-150px;
+  width:700px; height:700px;
+  background:radial-gradient(circle,rgba(26,77,184,.22) 0%,transparent 70%);
+  animation: glowPulse 8s ease-in-out infinite;
+}
+.hero-glow-2 {
+  position:absolute; bottom:-150px; left:-100px;
+  width:500px; height:500px;
+  background:radial-gradient(circle,rgba(184,151,90,.12) 0%,transparent 70%);
+  animation: glowPulse 10s ease-in-out infinite reverse;
+}
+@keyframes glowPulse {
+  0%,100% { opacity:.7; transform:scale(1); }
+  50% { opacity:1; transform:scale(1.08); }
+}
+.hero-dots {
+  position:absolute; right:8%; top:20%;
+  width:180px; height:180px;
+  background-image:radial-gradient(circle,rgba(184,151,90,.25) 1.5px,transparent 1.5px);
+  background-size:20px 20px;
+  opacity:.6;
+}
+.hero-content {
+  position:relative; z-index:2;
+  max-width:var(--container); margin:0 auto; padding:80px 24px;
+  display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;
+}
+.hero-left {}
+.hero-eyebrow {
+  display:inline-flex; align-items:center; gap:10px;
+  padding:6px 16px;
+  background:rgba(26,77,184,.18);
+  border:1px solid rgba(26,77,184,.35);
+  border-radius:100px;
+  font-size:.72rem; font-weight:700; letter-spacing:.12em;
+  color:var(--c-blue-light); text-transform:uppercase;
+  margin-bottom:28px;
+  animation: fadeSlideUp .7s .1s both;
+}
+.hero-eyebrow::before {
+  content:'';
+  width:6px; height:6px;
+  background:var(--c-blue-light);
+  border-radius:50%;
+  animation: blink 2s infinite;
+}
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.3} }
+.hero-headline {
+  font-family:var(--font-display);
+  font-size:clamp(2.6rem,5vw,4.4rem);
+  font-weight:700; line-height:1.1;
+  color:var(--c-white);
+  margin-bottom:22px;
+  animation: fadeSlideUp .7s .2s both;
+}
+.hero-headline .accent { color:var(--c-gold); }
+.hero-tagline {
+  font-size:1.05rem; line-height:1.75;
+  color:rgba(255,255,255,.68);
+  max-width:520px; margin-bottom:38px;
+  animation: fadeSlideUp .7s .35s both;
+}
+.hero-ctas {
+  display:flex; gap:14px; flex-wrap:wrap;
+  animation: fadeSlideUp .7s .45s both;
+}
+.hero-stats {
+  display:grid; grid-template-columns:repeat(3,1fr); gap:20px;
+  margin-top:52px; padding-top:40px;
+  border-top:1px solid rgba(255,255,255,.1);
+  animation: fadeSlideUp .7s .55s both;
+}
+.hero-stat-num {
+  font-family:var(--font-mono);
+  font-size:2rem; font-weight:700;
+  color:var(--c-white);
+  line-height:1;
+}
+.hero-stat-num .plus { color:var(--c-gold); }
+.hero-stat-label {
+  font-size:.78rem; color:rgba(255,255,255,.5);
+  margin-top:5px; letter-spacing:.04em;
+}
+.hero-right { animation: fadeSlideRight .8s .3s both; }
+.hero-visual {
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:var(--radius-lg);
+  padding:28px;
+  backdrop-filter:blur(10px);
+}
+.hero-visual-title {
+  font-size:.72rem; font-weight:700;
+  letter-spacing:.1em; text-transform:uppercase;
+  color:var(--c-gold); margin-bottom:20px;
+}
+.division-pills {
+  display:flex; flex-wrap:wrap; gap:8px;
+}
+.div-pill {
+  padding:7px 14px;
+  background:rgba(26,77,184,.15);
+  border:1px solid rgba(26,77,184,.25);
+  border-radius:6px;
+  font-size:.78rem; font-weight:500;
+  color:rgba(255,255,255,.8);
+  cursor:pointer;
+  transition:all var(--trans-fast);
+}
+.div-pill:hover {
+  background:rgba(26,77,184,.35);
+  border-color:rgba(26,77,184,.6);
+  color:#fff;
+}
+.hero-badge-row {
+  display:flex; gap:10px; margin-top:20px;
+  flex-wrap:wrap;
+}
+.hero-badge {
+  display:flex; align-items:center; gap:6px;
+  padding:8px 14px;
+  background:rgba(184,151,90,.12);
+  border:1px solid rgba(184,151,90,.2);
+  border-radius:6px;
+  font-size:.76rem; color:var(--c-gold); font-weight:500;
+}
+.hero-scroll {
+  position:absolute; bottom:36px; left:50%; transform:translateX(-50%);
+  display:flex; flex-direction:column; align-items:center; gap:8px;
+  color:rgba(255,255,255,.4); font-size:.72rem; letter-spacing:.1em;
+  text-transform:uppercase; animation:bounce 2s infinite;
+}
+.hero-scroll svg { animation:bounceDown 2s infinite; }
+@keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(6px)} }
+@keyframes bounceDown { 0%,100%{opacity:.4;transform:translateY(0)} 50%{opacity:1;transform:translateY(4px)} }
+
+@keyframes fadeSlideUp {
+  from { opacity:0; transform:translateY(24px); }
+  to { opacity:1; transform:translateY(0); }
+}
+@keyframes fadeSlideRight {
+  from { opacity:0; transform:translateX(24px); }
+  to { opacity:1; transform:translateX(0); }
+}
+
+/* ══════════════════════════════════════════════════════════
+   STATS BAND
+══════════════════════════════════════════════════════════ */
+.stats-band {
+  background:linear-gradient(135deg,var(--c-blue-dark) 0%,var(--c-navy) 100%);
+  padding:60px 0;
+  border-top:1px solid rgba(255,255,255,.06);
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.stats-grid {
+  display:grid; grid-template-columns:repeat(5,1fr);
+  gap:0;
+}
+.stat-item {
+  text-align:center; padding:20px;
+  position:relative;
+}
+.stat-item+.stat-item::before {
+  content:'';
+  position:absolute; left:0; top:20%; bottom:20%;
+  width:1px; background:rgba(255,255,255,.1);
+}
+.stat-num {
+  font-family:var(--font-mono);
+  font-size:2.4rem; font-weight:700;
+  color:var(--c-white);
+  line-height:1;
+  margin-bottom:6px;
+}
+.stat-num .stat-accent { color:var(--c-gold); }
+.stat-label {
+  font-size:.8rem; color:rgba(255,255,255,.55);
+  letter-spacing:.04em;
+}
+
+/* ══════════════════════════════════════════════════════════
+   OVERVIEW SECTION
+══════════════════════════════════════════════════════════ */
+.overview-grid {
+  display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center;
+}
+.overview-text .section-subtitle { max-width:100%; }
+.overview-text p { color:var(--c-text-mid); line-height:1.8; margin-bottom:18px; }
+.overview-pillars {
+  display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:36px;
+}
+.pillar {
+  display:flex; align-items:flex-start; gap:12px;
+  padding:16px 18px;
+  background:var(--c-platinum);
+  border-radius:var(--radius-md);
+  border:1px solid var(--c-border);
+  transition:all var(--trans-fast);
+}
+.pillar:hover { border-color:var(--c-blue-light); background:rgba(26,77,184,.04); }
+.pillar-icon {
+  width:36px; height:36px; flex-shrink:0;
+  background:linear-gradient(135deg,var(--c-blue),var(--c-blue-mid));
+  border-radius:8px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1rem; color:#fff;
+}
+.pillar-text { font-size:.88rem; font-weight:600; color:var(--c-text); }
+.pillar-sub { font-size:.76rem; color:var(--c-text-mid); }
+.overview-visual {
+  background:linear-gradient(145deg,var(--c-blue-dark),var(--c-navy));
+  border-radius:var(--radius-xl);
+  padding:40px;
+  position:relative; overflow:hidden;
+}
+.overview-visual::before {
+  content:'';
+  position:absolute; top:-80px; right:-80px;
+  width:300px; height:300px;
+  background:radial-gradient(circle,rgba(26,77,184,.3) 0%,transparent 70%);
+}
+.ov-stat {
+  position:relative; z-index:1;
+  display:flex; justify-content:space-between; align-items:center;
+  padding:16px 0;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.ov-stat:last-child { border-bottom:none; }
+.ov-stat-label { font-size:.85rem; color:rgba(255,255,255,.65); }
+.ov-stat-val {
+  font-family:var(--font-mono);
+  font-size:1.35rem; font-weight:700; color:var(--c-white);
+}
+.ov-stat-val .gold { color:var(--c-gold); }
+.ov-bar {
+  height:3px; background:rgba(255,255,255,.1); border-radius:2px;
+  margin-top:8px; overflow:hidden;
+}
+.ov-bar-fill {
+  height:100%;
+  background:linear-gradient(90deg,var(--c-blue-light),var(--c-gold));
+  border-radius:2px;
+  animation:barGrow 1.5s ease both;
+}
+@keyframes barGrow { from{width:0} }
+
+/* ══════════════════════════════════════════════════════════
+   SERVICES SECTION
+══════════════════════════════════════════════════════════ */
+.services-header { text-align:center; max-width:680px; margin:0 auto 56px; }
+.services-header .section-subtitle { margin:0 auto; }
+.services-count-badge {
+  display:inline-block;
+  padding:10px 24px;
+  background:linear-gradient(135deg,var(--c-blue),var(--c-blue-mid));
+  border-radius:100px;
+  font-size:.9rem; font-weight:600; color:#fff;
+  margin-top:20px;
+  box-shadow:var(--shadow-blue);
+}
+.divisions-tabs {
+  display:flex; flex-wrap:wrap; gap:8px;
+  justify-content:center;
+  margin-bottom:48px;
+}
+.div-tab {
+  padding:9px 20px;
+  background:transparent;
+  border:1.5px solid var(--c-border);
+  border-radius:100px;
+  font-size:.82rem; font-weight:500;
+  color:var(--c-text-mid);
+  cursor:pointer;
+  transition:all var(--trans-fast);
+}
+.div-tab:hover {
+  border-color:var(--c-blue);
+  color:var(--c-blue);
+  background:rgba(26,77,184,.05);
+}
+.div-tab.active {
+  background:var(--c-blue);
+  border-color:var(--c-blue);
+  color:#fff;
+}
+.division-panel { display:none; }
+.division-panel.active { display:block; }
+.division-intro {
+  background:linear-gradient(135deg,var(--c-blue-dark),var(--c-navy));
+  border-radius:var(--radius-lg);
+  padding:32px 40px;
+  margin-bottom:32px;
+  display:flex; justify-content:space-between; align-items:center;
+  flex-wrap:wrap; gap:20px;
+}
+.di-title {
+  font-family:var(--font-display);
+  font-size:1.5rem; font-weight:700; color:#fff; margin-bottom:6px;
+}
+.di-desc { font-size:.9rem; color:rgba(255,255,255,.65); max-width:560px; }
+.di-count {
+  font-family:var(--font-mono);
+  font-size:2.5rem; font-weight:700; color:var(--c-gold);
+  text-align:center; flex-shrink:0;
+}
+.di-count span { display:block; font-size:.72rem; color:rgba(255,255,255,.5); font-family:var(--font-body); font-weight:500; letter-spacing:.06em; text-transform:uppercase; }
+.service-cards {
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:20px;
+}
+.service-card {
+  background:var(--c-white);
+  border:1px solid var(--c-border);
+  border-radius:var(--radius-md);
+  padding:24px;
+  transition:all var(--trans-mid);
+  cursor:pointer;
+}
+.service-card:hover {
+  border-color:var(--c-blue);
+  box-shadow:var(--shadow-md);
+  transform:translateY(-2px);
+}
+.sc-code {
+  font-family:var(--font-mono);
+  font-size:.68rem; color:var(--c-blue);
+  letter-spacing:.06em; margin-bottom:8px;
+  display:block;
+}
+.sc-name {
+  font-size:.95rem; font-weight:600; color:var(--c-text);
+  margin-bottom:6px; line-height:1.35;
+}
+.sc-problem {
+  font-size:.8rem; color:var(--c-text-mid); line-height:1.5;
+  margin-bottom:12px;
+}
+.sc-deliverable {
+  font-size:.78rem;
+  padding:5px 10px;
+  background:var(--c-platinum);
+  border-radius:5px;
+  color:var(--c-text-mid);
+  display:inline-block; margin-bottom:8px;
+}
+.sc-footer {
+  display:flex; justify-content:space-between; align-items:center;
+  margin-top:12px; padding-top:12px;
+  border-top:1px solid var(--c-border);
+}
+.sc-pricing {
+  font-size:.75rem; font-weight:600;
+  padding:4px 10px;
+  background:rgba(26,77,184,.1);
+  color:var(--c-blue); border-radius:4px;
+}
+.sc-arrow { color:var(--c-blue); opacity:0; transition:all var(--trans-fast); }
+.service-card:hover .sc-arrow { opacity:1; transform:translateX(4px); }
+.services-cta { text-align:center; margin-top:48px; }
+
+/* ══════════════════════════════════════════════════════════
+   INDUSTRIES
+══════════════════════════════════════════════════════════ */
+.industries-grid {
+  display:grid; grid-template-columns:repeat(3,1fr); gap:24px;
+}
+.industry-card {
+  position:relative; overflow:hidden;
+  border-radius:var(--radius-md);
+  background:linear-gradient(145deg,var(--c-blue-dark),var(--c-navy));
+  padding:36px 28px;
+  cursor:pointer;
+  transition:all var(--trans-mid);
+}
+.industry-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-lg); }
+.industry-card::after {
+  content:'';
+  position:absolute; bottom:-40px; right:-40px;
+  width:140px; height:140px;
+  border:2px solid rgba(255,255,255,.05);
+  border-radius:50%;
+  transition:all var(--trans-mid);
+}
+.industry-card:hover::after { transform:scale(1.4); }
+.ind-icon {
+  font-size:2.2rem; margin-bottom:16px;
+  display:block;
+}
+.ind-name {
+  font-family:var(--font-display);
+  font-size:1.15rem; font-weight:600;
+  color:var(--c-white); margin-bottom:8px;
+}
+.ind-desc { font-size:.82rem; color:rgba(255,255,255,.55); line-height:1.55; }
+.ind-tag {
+  display:inline-block; margin-top:16px;
+  padding:4px 10px;
+  background:rgba(184,151,90,.15);
+  border:1px solid rgba(184,151,90,.25);
+  border-radius:4px;
+  font-size:.7rem; color:var(--c-gold); font-weight:600;
+}
+
+/* ══════════════════════════════════════════════════════════
+   WHY SPC
+══════════════════════════════════════════════════════════ */
+.why-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+.why-card {
+  padding:36px 32px;
+  background:var(--c-white);
+  border:1px solid var(--c-border);
+  border-radius:var(--radius-md);
+  transition:all var(--trans-mid);
+}
+.why-card:hover {
+  border-color:var(--c-gold);
+  box-shadow:0 8px 32px rgba(184,151,90,.15);
+  transform:translateY(-3px);
+}
+.why-num {
+  font-family:var(--font-mono);
+  font-size:.75rem; font-weight:700; letter-spacing:.1em;
+  color:var(--c-gold); margin-bottom:16px;
+  display:block;
+}
+.why-title {
+  font-family:var(--font-display);
+  font-size:1.1rem; font-weight:700;
+  color:var(--c-text); margin-bottom:10px;
+}
+.why-desc { font-size:.88rem; color:var(--c-text-mid); line-height:1.65; }
+
+/* ══════════════════════════════════════════════════════════
+   CTA SECTION
+══════════════════════════════════════════════════════════ */
+.cta-section {
+  background:linear-gradient(135deg,var(--c-blue-dark) 0%,var(--c-navy) 100%);
+  position:relative; overflow:hidden;
+}
+.cta-section::before {
+  content:'';
+  position:absolute; top:-100px; right:-100px;
+  width:500px; height:500px;
+  background:radial-gradient(circle,rgba(26,77,184,.35) 0%,transparent 70%);
+}
+.cta-inner {
+  position:relative; z-index:1;
+  text-align:center; max-width:700px; margin:0 auto;
+  padding:100px 24px;
+}
+.cta-inner .display-lg { color:var(--c-white); margin-bottom:18px; }
+.cta-inner p { color:rgba(255,255,255,.65); font-size:1.05rem; margin-bottom:38px; }
+.cta-inner .btn-group { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+
+/* ══════════════════════════════════════════════════════════
+   CONTACT / FORMS
+══════════════════════════════════════════════════════════ */
+.contact-grid {
+  display:grid; grid-template-columns:1fr 1.6fr; gap:60px; align-items:start;
+}
+.contact-info-card {
+  background:linear-gradient(145deg,var(--c-blue-dark),var(--c-navy));
+  border-radius:var(--radius-lg);
+  padding:44px;
+  position:sticky; top:100px;
+}
+.contact-info-title {
+  font-family:var(--font-display);
+  font-size:1.5rem; font-weight:700; color:#fff; margin-bottom:24px;
+}
+.contact-item {
+  display:flex; align-items:flex-start; gap:14px;
+  padding:16px 0;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.contact-item:last-child { border-bottom:none; }
+.ci-icon {
+  width:38px; height:38px; flex-shrink:0;
+  background:rgba(26,77,184,.25);
+  border-radius:8px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1rem;
+}
+.ci-label { font-size:.7rem; color:rgba(255,255,255,.4); text-transform:uppercase; letter-spacing:.08em; }
+.ci-value { font-size:.9rem; color:rgba(255,255,255,.85); font-weight:500; }
+.form-panel {
+  background:var(--c-white);
+  border:1px solid var(--c-border);
+  border-radius:var(--radius-lg);
+  padding:44px;
+  box-shadow:var(--shadow-sm);
+}
+.form-tabs {
+  display:flex; gap:0;
+  border:1.5px solid var(--c-border);
+  border-radius:var(--radius-sm);
+  overflow:hidden; margin-bottom:36px;
+}
+.form-tab {
+  flex:1; padding:11px 8px;
+  background:transparent; border:none;
+  font-size:.8rem; font-weight:600;
+  color:var(--c-text-mid); cursor:pointer;
+  transition:all var(--trans-fast);
+  text-align:center;
+}
+.form-tab.active {
+  background:var(--c-blue);
+  color:#fff;
+}
+.form-content { display:none; }
+.form-content.active { display:block; }
+.form-row { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.form-group { margin-bottom:20px; }
+.form-label {
+  display:block; margin-bottom:6px;
+  font-size:.82rem; font-weight:600; color:var(--c-text);
+}
+.form-label .req { color:var(--c-error); margin-left:3px; }
+.form-control {
+  width:100%; padding:11px 14px;
+  background:var(--c-white);
+  border:1.5px solid var(--c-border);
+  border-radius:var(--radius-sm);
+  font-family:var(--font-body);
+  font-size:.9rem; color:var(--c-text);
+  transition:border-color var(--trans-fast);
+  appearance:none;
+}
+.form-control:focus {
+  outline:none;
+  border-color:var(--c-blue);
+  box-shadow:0 0 0 3px rgba(26,77,184,.1);
+}
+.form-control::placeholder { color:var(--c-text-light); }
+select.form-control { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%234B5B72' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 14px center; padding-right:36px; }
+textarea.form-control { resize:vertical; min-height:110px; }
+.form-submit { width:100%; }
+.form-note {
+  text-align:center; margin-top:14px;
+  font-size:.78rem; color:var(--c-text-mid);
+}
+.form-success {
+  display:none; text-align:center; padding:32px;
+  background:rgba(22,163,74,.06);
+  border:1.5px solid rgba(22,163,74,.25);
+  border-radius:var(--radius-md); margin-top:20px;
+}
+.form-success.show { display:block; }
+.form-success .icon { font-size:2.5rem; margin-bottom:10px; }
+.inquiry-num {
+  font-family:var(--font-mono);
+  font-size:1.1rem; color:var(--c-blue);
+  font-weight:700; margin-top:6px;
+}
+
+/* ══════════════════════════════════════════════════════════
+   ABOUT PAGE
+══════════════════════════════════════════════════════════ */
+.about-hero {
+  background:linear-gradient(135deg,var(--c-navy) 60%,var(--c-blue-dark) 100%);
+  padding:140px 0 80px;
+  position:relative; overflow:hidden;
+}
+.about-hero-inner {
+  max-width:var(--container); margin:0 auto; padding:0 24px;
+  display:grid; grid-template-columns:1.2fr 1fr; gap:60px; align-items:center;
+}
+.about-badge-stack { display:flex; flex-direction:column; gap:12px; }
+.about-badge {
+  padding:16px 20px;
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:var(--radius-md);
+  display:flex; align-items:center; gap:12px;
+}
+.ab-icon { font-size:1.5rem; }
+.ab-text { font-size:.88rem; color:rgba(255,255,255,.8); font-weight:500; }
+.mvv-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.mvv-card {
+  padding:36px;
+  background:var(--c-white);
+  border:1.5px solid var(--c-border);
+  border-radius:var(--radius-md);
+}
+.mvv-icon {
+  width:52px; height:52px;
+  background:linear-gradient(135deg,var(--c-blue),var(--c-blue-mid));
+  border-radius:12px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.4rem; margin-bottom:20px;
+}
+.values-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+.value-item {
+  text-align:center; padding:28px 20px;
+  border:1px solid var(--c-border);
+  border-radius:var(--radius-md);
+  transition:all var(--trans-mid);
+}
+.value-item:hover {
+  border-color:var(--c-gold);
+  box-shadow:0 8px 28px rgba(184,151,90,.12);
+}
+.value-icon { font-size:2rem; margin-bottom:12px; }
+.value-name { font-weight:700; color:var(--c-text); font-size:.95rem; }
+.value-desc { font-size:.8rem; color:var(--c-text-mid); margin-top:6px; }
+.founder-section {
+  display:grid; grid-template-columns:360px 1fr; gap:60px; align-items:start;
+}
+.founder-card {
+  background:linear-gradient(145deg,var(--c-blue-dark),var(--c-navy));
+  border-radius:var(--radius-lg); padding:36px; text-align:center;
+}
+.founder-avatar {
+  width:100px; height:100px;
+  background:linear-gradient(135deg,var(--c-blue),var(--c-gold));
+  border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--font-display);
+  font-size:2.5rem; font-weight:700; color:#fff;
+  margin:0 auto 20px;
+}
+.founder-name {
+  font-family:var(--font-display);
+  font-size:1.3rem; font-weight:700; color:#fff; margin-bottom:4px;
+}
+.founder-title { font-size:.82rem; color:var(--c-gold); margin-bottom:16px; }
+.founder-quote {
+  font-size:.9rem; color:rgba(255,255,255,.65); line-height:1.7;
+  font-style:italic; border-top:1px solid rgba(255,255,255,.1); padding-top:16px;
+}
+.global-reach { text-align:center; }
+.reach-stats { display:grid; grid-template-columns:repeat(4,1fr); gap:32px; }
+.reach-stat { padding:28px; }
+.reach-num {
+  font-family:var(--font-mono); font-size:2.2rem; font-weight:700;
+  color:var(--c-blue); margin-bottom:8px;
+}
+.reach-label { font-size:.85rem; color:var(--c-text-mid); }
+
+/* ══════════════════════════════════════════════════════════
+   PROJECTS PAGE
+══════════════════════════════════════════════════════════ */
+.projects-hero {
+  background:linear-gradient(135deg,var(--c-navy),var(--c-blue-dark));
+  padding:140px 0 80px;
+}
+.project-filters {
+  display:flex; flex-wrap:wrap; gap:10px; margin-bottom:40px;
+}
+.pf-btn {
+  padding:8px 18px;
+  background:transparent;
+  border:1.5px solid var(--c-border);
+  border-radius:100px;
+  font-size:.82rem; font-weight:500;
+  color:var(--c-text-mid); cursor:pointer;
+  transition:all var(--trans-fast);
+}
+.pf-btn:hover, .pf-btn.active {
+  background:var(--c-blue); border-color:var(--c-blue); color:#fff;
+}
+.projects-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+.project-card {
+  background:var(--c-white);
+  border:1px solid var(--c-border);
+  border-radius:var(--radius-md);
+  overflow:hidden;
+  transition:all var(--trans-mid); cursor:pointer;
+}
+.project-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-md); }
+.project-img {
+  height:180px;
+  background:linear-gradient(135deg,var(--c-blue-dark),var(--c-navy));
+  position:relative; overflow:hidden;
+  display:flex; align-items:center; justify-content:center;
+}
+.project-img-icon { font-size:3rem; opacity:.4; }
+.project-img-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(135deg,rgba(26,77,184,.5),rgba(7,21,37,.7));
+}
+.project-body { padding:24px; }
+.project-cat {
+  font-size:.7rem; font-weight:700;
+  letter-spacing:.1em; text-transform:uppercase;
+  color:var(--c-blue); margin-bottom:8px;
+}
+.project-title {
+  font-family:var(--font-display);
+  font-size:1.05rem; font-weight:700;
+  color:var(--c-text); margin-bottom:8px; line-height:1.35;
+}
+.project-desc { font-size:.85rem; color:var(--c-text-mid); line-height:1.6; margin-bottom:16px; }
+.project-tags { display:flex; gap:6px; flex-wrap:wrap; }
+.project-tag {
+  padding:3px 9px;
+  background:var(--c-platinum);
+  border-radius:4px;
+  font-size:.7rem; color:var(--c-text-mid); font-weight:500;
+}
+.project-metrics {
+  display:flex; gap:16px; margin-top:14px; padding-top:14px;
+  border-top:1px solid var(--c-border);
+}
+.pm { text-align:center; }
+.pm-val {
+  font-family:var(--font-mono);
+  font-size:1rem; font-weight:700; color:var(--c-blue);
+}
+.pm-label { font-size:.7rem; color:var(--c-text-light); }
+
+/* ══════════════════════════════════════════════════════════
+   PARTNERS PAGE
+══════════════════════════════════════════════════════════ */
+.partners-hero {
+  background:linear-gradient(135deg,var(--c-navy),var(--c-blue-dark));
+  padding:140px 0 80px;
+}
+.partners-section { padding:80px 0; }
+.partner-logos { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin:40px 0; }
+.partner-logo-card {
+  padding:28px 24px;
+  background:var(--c-white);
+  border:1.5px solid var(--c-border);
+  border-radius:var(--radius-md);
+  display:flex; flex-direction:column; align-items:center;
+  text-align:center; gap:12px;
+  transition:all var(--trans-mid); cursor:pointer;
+}
+.partner-logo-card:hover {
+  border-color:var(--c-blue);
+  box-shadow:var(--shadow-md);
+  transform:translateY(-2px);
+}
+.partner-icon { font-size:2rem; }
+.partner-name { font-size:.9rem; font-weight:700; color:var(--c-text); }
+.partner-type { font-size:.76rem; color:var(--c-text-light); }
+.partner-badge { font-size:.68rem; font-weight:600; color:var(--c-blue); background:rgba(26,77,184,.1); padding:2px 8px; border-radius:4px; }
+.network-strip {
+  background:linear-gradient(135deg,var(--c-blue-dark),var(--c-navy));
+  border-radius:var(--radius-lg); padding:48px;
+  display:grid; grid-template-columns:repeat(4,1fr); gap:32px; text-align:center;
+}
+.ns-item {}
+.ns-num {
+  font-family:var(--font-mono); font-size:2rem; font-weight:700;
+  color:var(--c-gold); margin-bottom:6px;
+}
+.ns-label { font-size:.82rem; color:rgba(255,255,255,.6); }
+
+/* ══════════════════════════════════════════════════════════
+   BLOG
+══════════════════════════════════════════════════════════ */
+.blog-hero {
+  background:linear-gradient(135deg,var(--c-navy),var(--c-blue-dark));
+  padding:140px 0 80px;
+}
+.blog-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:28px; }
+.blog-card {
+  background:var(--c-white);
+  border:1px solid var(--c-border);
+  border-radius:var(--radius-md); overflow:hidden;
+  transition:all var(--trans-mid); cursor:pointer;
+}
+.blog-card:hover { transform:translateY(-3px); box-shadow:var(--shadow-md); }
+.blog-img {
+  height:160px;
+  background:linear-gradient(135deg,var(--c-blue-dark),var(--c-navy));
+  display:flex; align-items:center; justify-content:center;
+  font-size:2.5rem; opacity:.6;
+}
+.blog-body { padding:24px; }
+.blog-cat {
+  font-size:.7rem; font-weight:700; text-transform:uppercase;
+  letter-spacing:.1em; color:var(--c-blue); margin-bottom:8px;
+}
+.blog-title {
+  font-family:var(--font-display);
+  font-size:1rem; font-weight:700; color:var(--c-text);
+  margin-bottom:8px; line-height:1.4;
+}
+.blog-excerpt { font-size:.83rem; color:var(--c-text-mid); line-height:1.6; }
+.blog-footer {
+  padding:14px 24px;
+  border-top:1px solid var(--c-border);
+  display:flex; justify-content:space-between; align-items:center;
+  font-size:.78rem; color:var(--c-text-light);
+}
+.blog-read { color:var(--c-blue); font-weight:600; }
+
+/* ══════════════════════════════════════════════════════════
+   CLIENT PORTAL
+══════════════════════════════════════════════════════════ */
+.portal-hero {
+  background:linear-gradient(135deg,var(--c-navy),var(--c-blue-dark));
+  padding:140px 0 80px;
+}
+.portal-features {
+  display:grid; grid-template-columns:repeat(3,1fr); gap:24px;
+}
+.pf-card {
+  padding:32px;
+  background:var(--c-white);
+  border:1px solid var(--c-border);
+  border-radius:var(--radius-md);
+  text-align:center;
+  transition:all var(--trans-mid);
+}
+.pf-card:hover { border-color:var(--c-blue); box-shadow:var(--shadow-md); }
+.pf-icon { font-size:2.2rem; margin-bottom:16px; }
+.pf-title { font-family:var(--font-display); font-size:1.05rem; font-weight:700; margin-bottom:8px; }
+.pf-desc { font-size:.85rem; color:var(--c-text-mid); line-height:1.6; }
+.portal-login-card {
+  max-width:480px; margin:0 auto;
+  background:var(--c-white);
+  border:1.5px solid var(--c-border);
+  border-radius:var(--radius-lg); padding:44px;
+  box-shadow:var(--shadow-md);
+}
+.portal-login-title {
+  font-family:var(--font-display);
+  font-size:1.6rem; font-weight:700; text-align:center; margin-bottom:8px;
+}
+.portal-login-sub { font-size:.88rem; color:var(--c-text-mid); text-align:center; margin-bottom:32px; }
+
+/* ══════════════════════════════════════════════════════════
+   FOOTER
+══════════════════════════════════════════════════════════ */
+.footer {
+  background:var(--c-navy);
+  border-top:1px solid rgba(255,255,255,.06);
+}
+.footer-main {
+  padding:70px 0 48px;
+  display:grid; grid-template-columns:1.6fr 1fr 1fr 1fr; gap:48px;
+}
+.footer-brand {}
+.footer-logo {
+  display:flex; align-items:center; gap:12px; margin-bottom:20px; cursor:pointer;
+}
+.footer-brand-name {
+  font-size:.72rem; font-weight:700; letter-spacing:.12em;
+  color:#fff; text-transform:uppercase;
+}
+.footer-brand-tag { font-size:.62rem; color:var(--c-gold); }
+.footer-brand-desc {
+  font-size:.85rem; color:rgba(255,255,255,.5); line-height:1.7; margin-bottom:24px;
+}
+.footer-social { display:flex; gap:10px; }
+.social-btn {
+  width:34px; height:34px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:6px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:.85rem; cursor:pointer; color:rgba(255,255,255,.6);
+  transition:all var(--trans-fast);
+}
+.social-btn:hover { background:var(--c-blue); border-color:var(--c-blue); color:#fff; }
+.footer-col {}
+.footer-col-title {
+  font-size:.75rem; font-weight:700;
+  letter-spacing:.1em; text-transform:uppercase;
+  color:var(--c-gold); margin-bottom:20px;
+}
+.footer-link {
+  display:block; padding:5px 0;
+  font-size:.85rem; color:rgba(255,255,255,.5);
+  cursor:pointer; transition:color var(--trans-fast);
+}
+.footer-link:hover { color:rgba(255,255,255,.85); }
+.footer-bottom {
+  padding:22px 0;
+  border-top:1px solid rgba(255,255,255,.06);
+  display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;
+}
+.footer-copy { font-size:.8rem; color:rgba(255,255,255,.35); }
+.footer-legal { display:flex; gap:20px; }
+.footer-legal a {
+  font-size:.8rem; color:rgba(255,255,255,.35); cursor:pointer;
+  transition:color var(--trans-fast);
+}
+.footer-legal a:hover { color:rgba(255,255,255,.65); }
+
+/* ══════════════════════════════════════════════════════════
+   NEWSLETTER STRIP
+══════════════════════════════════════════════════════════ */
+.newsletter-strip {
+  background:linear-gradient(135deg,rgba(26,77,184,.12),rgba(184,151,90,.08));
+  border:1px solid rgba(26,77,184,.15);
+  border-radius:var(--radius-lg);
+  padding:40px 48px;
+  display:flex; align-items:center; justify-content:space-between; gap:32px;
+  margin:60px 0;
+  flex-wrap:wrap;
+}
+.nl-text {}
+.nl-title { font-family:var(--font-display); font-size:1.3rem; font-weight:700; margin-bottom:6px; }
+.nl-sub { font-size:.88rem; color:var(--c-text-mid); }
+.nl-form { display:flex; gap:12px; flex-wrap:wrap; flex:0 0 420px; }
+.nl-input {
+  flex:1; padding:11px 16px;
+  background:var(--c-white);
+  border:1.5px solid var(--c-border);
+  border-radius:var(--radius-sm);
+  font-family:var(--font-body); font-size:.9rem;
+}
+.nl-input:focus { outline:none; border-color:var(--c-blue); }
+
+/* ══════════════════════════════════════════════════════════
+   SEARCH OVERLAY
+══════════════════════════════════════════════════════════ */
+.search-overlay {
+  display:none; position:fixed; inset:0; z-index:2000;
+  background:rgba(7,21,37,.92);
+  backdrop-filter:blur(12px);
+  align-items:flex-start; justify-content:center;
+  padding-top:100px;
+}
+.search-overlay.open { display:flex; }
+.search-box {
+  width:100%; max-width:680px; padding:0 24px;
+}
+.search-input-wrap {
+  display:flex; align-items:center; gap:12px;
+  background:rgba(255,255,255,.08);
+  border:2px solid rgba(255,255,255,.2);
+  border-radius:var(--radius-md);
+  padding:16px 20px;
+}
+.search-icon { font-size:1.2rem; color:rgba(255,255,255,.5); }
+.search-input {
+  flex:1; background:none; border:none;
+  font-family:var(--font-body); font-size:1.1rem;
+  color:#fff;
+}
+.search-input::placeholder { color:rgba(255,255,255,.35); }
+.search-input:focus { outline:none; }
+.search-close {
+  background:none; border:none; color:rgba(255,255,255,.5);
+  font-size:1.3rem; cursor:pointer;
+  transition:color var(--trans-fast);
+}
+.search-close:hover { color:#fff; }
+.search-results { margin-top:20px; }
+.sr-item {
+  padding:14px 20px;
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:var(--radius-sm);
+  margin-bottom:8px; cursor:pointer;
+  transition:all var(--trans-fast);
+}
+.sr-item:hover { background:rgba(255,255,255,.1); }
+.sr-code { font-family:var(--font-mono); font-size:.7rem; color:var(--c-blue-light); }
+.sr-name { font-size:.9rem; color:#fff; font-weight:500; }
+.sr-div { font-size:.76rem; color:rgba(255,255,255,.4); }
+
+/* ══════════════════════════════════════════════════════════
+   MODAL
+══════════════════════════════════════════════════════════ */
+.modal-overlay {
+  display:none; position:fixed; inset:0; z-index:3000;
+  background:rgba(7,21,37,.7);
+  backdrop-filter:blur(4px);
+  align-items:center; justify-content:center; padding:20px;
+}
+.modal-overlay.open { display:flex; }
+.modal {
+  background:var(--c-white);
+  border-radius:var(--radius-lg);
+  padding:40px;
+  max-width:560px; width:100%;
+  max-height:90vh; overflow-y:auto;
+  box-shadow:var(--shadow-lg);
+  position:relative;
+}
+.modal-close {
+  position:absolute; top:16px; right:16px;
+  width:30px; height:30px;
+  background:var(--c-platinum); border:none;
+  border-radius:50%; cursor:pointer;
+  font-size:1rem; color:var(--c-text-mid);
+  transition:all var(--trans-fast);
+}
+.modal-close:hover { background:var(--c-border); }
+
+/* ══════════════════════════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════════════════════════ */
+@media(max-width:1100px) {
+  .hero-content { grid-template-columns:1fr; }
+  .hero-right { display:none; }
+  .overview-grid { grid-template-columns:1fr; gap:40px; }
+  .footer-main { grid-template-columns:1.2fr 1fr 1fr; }
+  .stats-grid { grid-template-columns:repeat(3,1fr); }
+  .stat-item:nth-child(4)::before,.stat-item:nth-child(5)::before { display:none; }
+}
+@media(max-width:900px) {
+  .industries-grid { grid-template-columns:repeat(2,1fr); }
+  .why-grid { grid-template-columns:1fr 1fr; }
+  .grid-3 { grid-template-columns:1fr 1fr; }
+  .grid-4 { grid-template-columns:repeat(2,1fr); }
+  .contact-grid { grid-template-columns:1fr; }
+  .contact-info-card { position:static; }
+  .founder-section { grid-template-columns:1fr; }
+  .values-grid { grid-template-columns:repeat(2,1fr); }
+  .mvv-grid { grid-template-columns:1fr 1fr; }
+  .projects-grid,.blog-grid { grid-template-columns:1fr 1fr; }
+  .partners-hero,.about-hero-inner { grid-template-columns:1fr; }
+  .about-hero-inner .about-badge-stack { display:none; }
+  .nav-links { display:none; }
+  .hamburger { display:flex; align-items:center; justify-content:center; }
+}
+@media(max-width:640px) {
+  :root { --section-pad:60px 0; }
+  .industries-grid,.why-grid,.grid-2,.grid-3,.grid-4 { grid-template-columns:1fr; }
+  .hero-stats { grid-template-columns:repeat(2,1fr); }
+  .stats-grid { grid-template-columns:repeat(2,1fr); }
+  .form-row { grid-template-columns:1fr; }
+  .footer-main { grid-template-columns:1fr 1fr; }
+  .projects-grid,.blog-grid { grid-template-columns:1fr; }
+  .partner-logos { grid-template-columns:1fr 1fr; }
+  .network-strip { grid-template-columns:1fr 1fr; }
+  .reach-stats { grid-template-columns:1fr 1fr; }
+  .newsletter-strip { flex-direction:column; }
+  .nl-form { flex:none; width:100%; }
+  .footer-bottom { flex-direction:column; text-align:center; }
+}
+
+/* ══════════════════════════════════════════════════════════
+   ANIMATION HELPERS
+══════════════════════════════════════════════════════════ */
+.fade-in { opacity:0; transform:translateY(20px); transition:opacity .6s ease,transform .6s ease; }
+.fade-in.visible { opacity:1; transform:translateY(0); }
+.stagger > *:nth-child(1){transition-delay:.05s}
+.stagger > *:nth-child(2){transition-delay:.12s}
+.stagger > *:nth-child(3){transition-delay:.19s}
+.stagger > *:nth-child(4){transition-delay:.26s}
+.stagger > *:nth-child(5){transition-delay:.33s}
+.stagger > *:nth-child(6){transition-delay:.4s}
+
+/* Counter animate */
+.count-num { display:inline-block; }
+
+/* Page transition */
+.page { animation:pageIn .3s ease; }
+@keyframes pageIn { from{opacity:0;transform:translateY(8px)} to{opacity:1;transform:translateY(0)} }
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════ NAVBAR ════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="showPage('home')">
+      <div class="nav-logo-icon"><span>SPC</span></div>
+      <div class="nav-logo-text">
+        <div class="nav-logo-main">Slimani Precision Consulting</div>
+        <div class="nav-logo-tagline">Precision. Strategy. Growth.</div>
+      </div>
+    </div>
+    <div class="nav-links">
+      <span class="nav-link active" onclick="showPage('home')">Home</span>
+      <span class="nav-link" onclick="showPage('about')">About SPC</span>
+      <span class="nav-link" onclick="showPage('services')">Services</span>
+      <span class="nav-link" onclick="showPage('industries')">Industries</span>
+      <span class="nav-link" onclick="showPage('projects')">Projects</span>
+      <span class="nav-link" onclick="showPage('partners')">Partners</span>
+      <span class="nav-link" onclick="showPage('blog')">Insights</span>
+      <span class="nav-link" onclick="showPage('contact')">Contact</span>
+    </div>
+    <div class="nav-actions">
+      <div class="nav-search" onclick="openSearch()" title="Search services">🔍</div>
+      <div class="lang-switcher">
+        <button class="lang-btn active" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" onclick="setLang('ar')">عر</button>
+      </div>
+      <div class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode">🌙</div>
+      <a class="btn btn-gold btn-sm" onclick="showPage('contact')">Book Consultation</a>
+    </div>
+    <button class="hamburger" onclick="toggleMobile()">☰</button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <span class="mobile-link" onclick="showPage('home');toggleMobile()">Home</span>
+  <span class="mobile-link" onclick="showPage('about');toggleMobile()">About SPC</span>
+  <span class="mobile-link" onclick="showPage('services');toggleMobile()">Services</span>
+  <span class="mobile-link" onclick="showPage('industries');toggleMobile()">Industries</span>
+  <span class="mobile-link" onclick="showPage('projects');toggleMobile()">Projects</span>
+  <span class="mobile-link" onclick="showPage('partners');toggleMobile()">Partners</span>
+  <span class="mobile-link" onclick="showPage('blog');toggleMobile()">Insights</span>
+  <span class="mobile-link" onclick="showPage('contact');toggleMobile()">Contact</span>
+  <span class="mobile-link" onclick="showPage('portal');toggleMobile()">Client Portal</span>
+  <div style="padding:16px 0;border-top:1px solid rgba(255,255,255,.1);margin-top:16px;">
+    <a class="btn btn-gold" style="width:100%;justify-content:center;" onclick="showPage('contact');toggleMobile()">Book a Consultation</a>
+  </div>
+</div>
+
+<!-- ═══════════════════ SEARCH OVERLAY ═══════════════════ -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <div class="search-input-wrap">
+      <span class="search-icon">🔍</span>
+      <input class="search-input" id="searchInput" placeholder="Search services, divisions, industries…" oninput="doSearch(this.value)"/>
+      <button class="search-close" onclick="closeSearch()">✕</button>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════ SERVICE MODAL ════════════════════ -->
+<div class="modal-overlay" id="serviceModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════
+     PAGE: HOME
+══════════════════════════════════════════════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-canvas">
+      <div class="hero-grid"></div>
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+      <div class="hero-dots"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-eyebrow">International Advisory Firm</div>
+        <h1 class="hero-headline">
+          Precision.<br>Strategy.<br><span class="accent">Growth.</span>
+        </h1>
+        <p class="hero-tagline">
+          Slimani Precision Consulting delivers more than 2,000 specialized advisory services across legal, compliance, governance, finance, technology, HR, and sector-specific domains — to businesses, investors, institutions, and governments worldwide.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold btn-lg" onclick="showPage('contact')">Request a Consultation</a>
+          <a class="btn btn-outline btn-lg" onclick="showPage('services')">Explore Services</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num"><span class="count-num" data-target="2000">0</span><span class="plus">+</span></div>
+            <div class="hero-stat-label">Specialized Services</div>
+          </div>
+          <div>
+            <div class="hero-stat-num"><span class="count-num" data-target="11">0</span></div>
+            <div class="hero-stat-label">Professional Divisions</div>
+          </div>
+          <div>
+            <div class="hero-stat-num"><span class="count-num" data-target="50">0</span><span class="plus">+</span></div>
+            <div class="hero-stat-label">Countries Served</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-visual">
+          <div class="hero-visual-title">Our 11 Practice Divisions</div>
+          <div class="division-pills">
+            <span class="div-pill" onclick="showPage('services');selectDivision(0)">⚖️ Legal Advisory</span>
+            <span class="div-pill" onclick="showPage('services');selectDivision(1)">🛡️ Compliance & Risk</span>
+            <span class="div-pill" onclick="showPage('services');selectDivision(2)">🏛️ Governance</span>
+            <span class="div-pill" onclick="showPage('services');selectDivision(3)">💰 Finance & Accounting</span>
+            <span class="div-pill" onclick="showPage('services');selectDivision(4)">🧾 Tax & Fiscal</span>
+            <span class="div-pill" onclick="showPage('services');selectDivision(5)">📋 Legal & Corporate</span>
+            <span class="div-pill" onclick="showPage('services');selectDivision(6)">👥 HR & Talent</span>
+            <span class="div-pill" onclick="showPage('services');selectDivision(7)">💻 Technology & Digital</span>
+            <span class="div-pill" onclick="showPage('services');selectDivision(8)">🌐 Legal Gov & Compliance</span>
+            <span class="div-pill" onclick="showPage('services');selectDivision(9)">🌱 Sector Advisory</span>
+            <span class="div-pill" onclick="showPage('services');selectDivision(10)">👔 Executive Leadership</span>
+          </div>
+          <div class="hero-badge-row">
+            <div class="hero-badge">✅ FATF Compliant Frameworks</div>
+            <div class="hero-badge">🌍 50+ Countries</div>
+            <div class="hero-badge">📊 2,000+ Services</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 2v10M2 7l5 5 5-5" stroke="rgba(255,255,255,.5)" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <div class="stats-band">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-num"><span class="count-num" data-target="2000">0</span><span class="stat-accent">+</span></div>
+          <div class="stat-label">Consulting Services</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span class="count-num" data-target="11">0</span></div>
+          <div class="stat-label">Practice Divisions</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span class="count-num" data-target="50">0</span><span class="stat-accent">+</span></div>
+          <div class="stat-label">Countries Served</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span class="count-num" data-target="9">0</span></div>
+          <div class="stat-label">Industry Sectors</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span class="count-num" data-target="100">0</span><span class="stat-accent">%</span></div>
+          <div class="stat-label">Client-First Approach</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OVERVIEW -->
+  <section class="section">
+    <div class="container">
+      <div class="overview-grid">
+        <div class="overview-text fade-in">
+          <span class="section-label">Who We Are</span>
+          <h2 class="display-lg section-title">A Global Advisory Firm Built on Precision</h2>
+          <div class="gold-line"></div>
+          <p>Slimani Precision Consulting (SPC) is an international consulting and advisory firm providing strategic, legal, governance, compliance, financial, digital transformation, HR, and sector-specific advisory services to businesses, investors, institutions, governments, and international organizations.</p>
+          <p>Our integrated approach combines deep sector expertise with rigorous analytical frameworks — delivering actionable insights and measurable outcomes across 11 professional divisions and over 2,000 specialized services.</p>
+          <div class="overview-pillars stagger">
+            <div class="pillar"><div class="pillar-icon">⚡</div><div><div class="pillar-text">Precision-First</div><div class="pillar-sub">Every engagement is meticulously scoped</div></div></div>
+            <div class="pillar"><div class="pillar-icon">🌍</div><div><div class="pillar-text">Global Reach</div><div class="pillar-sub">Advisory in 50+ countries</div></div></div>
+            <div class="pillar"><div class="pillar-icon">📐</div><div><div class="pillar-text">Structured Delivery</div><div class="pillar-sub">Clear deliverables, defined timelines</div></div></div>
+            <div class="pillar"><div class="pillar-icon">🎯</div><div><div class="pillar-text">Results-Driven</div><div class="pillar-sub">Outcomes measured from day one</div></div></div>
+          </div>
+        </div>
+        <div class="overview-visual fade-in">
+          <div class="ov-stat">
+            <div class="ov-stat-label">Legal & Compliance Services</div>
+            <div class="ov-stat-val"><span class="gold">400+</span></div>
+          </div>
+          <div class="ov-bar"><div class="ov-bar-fill" style="width:85%"></div></div>
+          <div class="ov-stat">
+            <div class="ov-stat-label">Governance & Corporate Services</div>
+            <div class="ov-stat-val"><span class="gold">400+</span></div>
+          </div>
+          <div class="ov-bar"><div class="ov-bar-fill" style="width:78%;animation-delay:.2s"></div></div>
+          <div class="ov-stat">
+            <div class="ov-stat-label">Finance, Tax & Accounting</div>
+            <div class="ov-stat-val"><span class="gold">400+</span></div>
+          </div>
+          <div class="ov-bar"><div class="ov-bar-fill" style="width:75%;animation-delay:.4s"></div></div>
+          <div class="ov-stat">
+            <div class="ov-stat-label">HR, Technology & Digital</div>
+            <div class="ov-stat-val"><span class="gold">400+</span></div>
+          </div>
+          <div class="ov-bar"><div class="ov-bar-fill" style="width:70%;animation-delay:.6s"></div></div>
+          <div class="ov-stat">
+            <div class="ov-stat-label">Sector & Executive Advisory</div>
+            <div class="ov-stat-val"><span class="gold">400+</span></div>
+          </div>
+          <div class="ov-bar"><div class="ov-bar-fill" style="width:65%;animation-delay:.8s"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED SERVICES -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="services-header">
+        <span class="section-label">What We Do</span>
+        <h2 class="display-lg">Our Practice Divisions</h2>
+        <p class="section-subtitle">Eleven integrated divisions delivering specialized advisory solutions across every critical business function.</p>
+        <div class="services-count-badge">📋 More than 2,000 specialized consulting services available</div>
+      </div>
+      <div class="grid-3 stagger" style="margin-top:0">
+        <div class="card fade-in" onclick="showPage('services');selectDivision(0)" style="cursor:pointer">
+          <div class="badge badge-blue" style="margin-bottom:16px">Division 1</div>
+          <div style="font-size:2rem;margin-bottom:14px">⚖️</div>
+          <h3 class="display-md" style="margin-bottom:10px">Legal Advisory</h3>
+          <p style="font-size:.85rem;color:var(--c-text-mid);line-height:1.65">Contract services, corporate law, employment, regulatory advisory, IP, due diligence, legal structuring and dispute prevention.</p>
+          <div class="sc-footer" style="margin-top:20px">
+            <span class="sc-pricing">200 Services</span>
+            <span class="sc-arrow">→</span>
+          </div>
+        </div>
+        <div class="card fade-in" onclick="showPage('services');selectDivision(1)" style="cursor:pointer">
+          <div class="badge badge-blue" style="margin-bottom:16px">Division 2</div>
+          <div style="font-size:2rem;margin-bottom:14px">🛡️</div>
+          <h3 class="display-md" style="margin-bottom:10px">Compliance & Risk</h3>
+          <p style="font-size:.85rem;color:var(--c-text-mid);line-height:1.65">AML/KYC, FATF compliance, regulatory frameworks, internal controls, enterprise risk management, data protection.</p>
+          <div class="sc-footer" style="margin-top:20px">
+            <span class="sc-pricing">200 Services</span>
+            <span class="sc-arrow">→</span>
+          </div>
+        </div>
+        <div class="card fade-in" onclick="showPage('services');selectDivision(2)" style="cursor:pointer">
+          <div class="badge badge-blue" style="margin-bottom:16px">Division 3</div>
+          <div style="font-size:2rem;margin-bottom:14px">🏛️</div>
+          <h3 class="display-md" style="margin-bottom:10px">Governance</h3>
+          <p style="font-size:.85rem;color:var(--c-text-mid);line-height:1.65">Board advisory, governance frameworks, corporate secretariat, ethics programs, governance audits and effectiveness reviews.</p>
+          <div class="sc-footer" style="margin-top:20px">
+            <span class="sc-pricing">200 Services</span>
+            <span class="sc-arrow">→</span>
+          </div>
+        </div>
+        <div class="card fade-in" onclick="showPage('services');selectDivision(3)" style="cursor:pointer">
+          <div class="badge badge-blue" style="margin-bottom:16px">Division 4</div>
+          <div style="font-size:2rem;margin-bottom:14px">💰</div>
+          <h3 class="display-md" style="margin-bottom:10px">Finance & Accounting</h3>
+          <p style="font-size:.85rem;color:var(--c-text-mid);line-height:1.65">Bookkeeping, financial reporting, IFRS/GAAP, financial modeling, valuation, budgeting and investment advisory.</p>
+          <div class="sc-footer" style="margin-top:20px">
+            <span class="sc-pricing">200 Services</span>
+            <span class="sc-arrow">→</span>
+          </div>
+        </div>
+        <div class="card fade-in" onclick="showPage('services');selectDivision(6)" style="cursor:pointer">
+          <div class="badge badge-blue" style="margin-bottom:16px">Division 7</div>
+          <div style="font-size:2rem;margin-bottom:14px">👥</div>
+          <h3 class="display-md" style="margin-bottom:10px">HR & Talent</h3>
+          <p style="font-size:.85rem;color:var(--c-text-mid);line-height:1.65">Workforce planning, organizational design, talent acquisition, compensation, performance management and HR transformation.</p>
+          <div class="sc-footer" style="margin-top:20px">
+            <span class="sc-pricing">200 Services</span>
+            <span class="sc-arrow">→</span>
+          </div>
+        </div>
+        <div class="card fade-in" onclick="showPage('services');selectDivision(7)" style="cursor:pointer">
+          <div class="badge badge-blue" style="margin-bottom:16px">Division 8</div>
+          <div style="font-size:2rem;margin-bottom:14px">💻</div>
+          <h3 class="display-md" style="margin-bottom:10px">Technology & Digital</h3>
+          <p style="font-size:.85rem;color:var(--c-text-mid);line-height:1.65">IT strategy, digital transformation, enterprise architecture, software development, cybersecurity and data governance.</p>
+          <div class="sc-footer" style="margin-top:20px">
+            <span class="sc-pricing">200 Services</span>
+            <span class="sc-arrow">→</span>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:40px">
+        <a class="btn btn-primary btn-lg" onclick="showPage('services')">View All 11 Divisions & 2,000+ Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section class="section">
+    <div class="container">
+      <span class="section-label">Sectors We Serve</span>
+      <h2 class="display-lg section-title">Industries We Serve</h2>
+      <div class="industries-grid fade-in">
+        <div class="industry-card"><span class="ind-icon">🌾</span><div class="ind-name">Agriculture & Agribusiness</div><div class="ind-desc">Farm advisory, food systems, agri-finance, precision agriculture and rural development.</div><span class="ind-tag">40 Services</span></div>
+        <div class="industry-card"><span class="ind-icon">⚡</span><div class="ind-name">Energy & Natural Resources</div><div class="ind-desc">Energy project advisory, regulatory compliance, investment structuring and ESG.</div><span class="ind-tag">Sector Advisory</span></div>
+        <div class="industry-card"><span class="ind-icon">🏭</span><div class="ind-name">Manufacturing & Industry</div><div class="ind-desc">Operational excellence, supply chain, ERP advisory, workforce management and compliance.</div><span class="ind-tag">Cross-Division</span></div>
+        <div class="industry-card"><span class="ind-icon">🏗️</span><div class="ind-name">Infrastructure</div><div class="ind-desc">PPP advisory, project finance, EPC contract support, regulatory and government relations.</div><span class="ind-tag">Sector Advisory</span></div>
+        <div class="industry-card"><span class="ind-icon">🏦</span><div class="ind-name">Financial Services</div><div class="ind-desc">Banking advisory, AML/KYC, regulatory compliance, fintech strategy and investment advisory.</div><span class="ind-tag">Priority Sector</span></div>
+        <div class="industry-card"><span class="ind-icon">🏥</span><div class="ind-name">Healthcare & Life Sciences</div><div class="ind-desc">Hospital management, medical licensing, healthcare compliance, pharma market entry.</div><span class="ind-tag">40 Services</span></div>
+        <div class="industry-card"><span class="ind-icon">🏛️</span><div class="ind-name">Public Sector & Government</div><div class="ind-desc">Institutional reform, public governance, procurement, capacity building and policy advisory.</div><span class="ind-tag">Sector Advisory</span></div>
+        <div class="industry-card"><span class="ind-icon">🌐</span><div class="ind-name">NGOs & International Orgs</div><div class="ind-desc">Compliance frameworks, governance advisory, donor reporting and program management.</div><span class="ind-tag">International</span></div>
+        <div class="industry-card"><span class="ind-icon">💡</span><div class="ind-name">Technology & Innovation</div><div class="ind-desc">Digital strategy, product advisory, IT governance, startup support and technology M&A.</div><span class="ind-tag">Digital Division</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY SPC -->
+  <section class="section section-alt">
+    <div class="container">
+      <div style="text-align:center;max-width:620px;margin:0 auto 56px">
+        <span class="section-label">Why Choose SPC</span>
+        <h2 class="display-lg">The SPC Advantage</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card"><span class="why-num">01</span><div class="why-title">Unmatched Breadth</div><p class="why-desc">Over 2,000 precisely catalogued services across 11 divisions — from a single NDA to an enterprise-wide transformation program.</p></div>
+        <div class="why-card"><span class="why-num">02</span><div class="why-title">Structured Deliverables</div><p class="why-desc">Every engagement produces clear, tangible outputs — reports, frameworks, roadmaps, policies — not just advice.</p></div>
+        <div class="why-card"><span class="why-num">03</span><div class="why-title">International Expertise</div><p class="why-desc">Cross-border advisory capabilities spanning regulatory, legal, financial and cultural dimensions across 50+ countries.</p></div>
+        <div class="why-card"><span class="why-num">04</span><div class="why-title">Integrated Approach</div><p class="why-desc">Our divisions work in concert — legal, compliance, governance and strategy aligned to deliver coherent, sustainable outcomes.</p></div>
+        <div class="why-card"><span class="why-num">05</span><div class="why-title">Institutional-Grade Quality</div><p class="why-desc">Our methodologies and standards meet the requirements of international institutions, sovereign bodies and listed companies.</p></div>
+        <div class="why-card"><span class="why-num">06</span><div class="why-title">Flexible Engagement</div><p class="why-desc">Fixed-fee projects, monthly retainers, strategic mandates — structured to match your operational and budgetary needs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="section cta-section">
+    <div class="cta-inner">
+      <span class="section-label" style="color:rgba(255,255,255,.5)">Ready to Begin</span>
+      <h2 class="display-lg">Let's Build Your Advisory Strategy</h2>
+      <p>Whether you need a single deliverable or a full-scale advisory mandate, SPC is your trusted international partner.</p>
+      <div class="btn-group">
+        <a class="btn btn-gold btn-lg" onclick="showPage('contact')">Request a Consultation</a>
+        <a class="btn btn-outline btn-lg" onclick="showPage('services')">Browse Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION (Home) -->
+  <section class="section" id="home-contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div class="contact-info-title">Get in Touch</div>
+          <div class="contact-item"><div class="ci-icon">📍</div><div><div class="ci-label">Address</div><div class="ci-value">Slimani Precision Consulting, International Advisory Offices</div></div></div>
+          <div class="contact-item"><div class="ci-icon">📧</div><div><div class="ci-label">Email</div><div class="ci-value">contact@spc-advisory.com</div></div></div>
+          <div class="contact-item"><div class="ci-icon">📞</div><div><div class="ci-label">Phone</div><div class="ci-value">Available upon consultation request</div></div></div>
+          <div class="contact-item"><div class="ci-icon">🌐</div><div><div class="ci-label">Languages</div><div class="ci-value">English · Français · العربية</div></div></div>
+          <div class="contact-item"><div class="ci-icon">🕐</div><div><div class="ci-label">Response Time</div><div class="ci-value">Within 24 business hours</div></div></div>
+        </div>
+        <div class="form-panel">
+          <h3 class="display-md" style="margin-bottom:8px">Quick Inquiry</h3>
+          <p style="color:var(--c-text-mid);font-size:.88rem;margin-bottom:28px">Tell us about your needs and we will respond within 24 hours.</p>
+          <form onsubmit="submitForm(event,'quick')">
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Full Name <span class="req">*</span></label>
+                <input class="form-control" type="text" placeholder="Your name" required/>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Organization <span class="req">*</span></label>
+                <input class="form-control" type="text" placeholder="Company / Institution" required/>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Email <span class="req">*</span></label>
+                <input class="form-control" type="email" placeholder="your@email.com" required/>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone</label>
+                <input class="form-control" type="tel" placeholder="+1 234 567 8900"/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Division of Interest <span class="req">*</span></label>
+              <select class="form-control" required>
+                <option value="">— Select Division —</option>
+                <option>Division 1 – Legal Advisory</option>
+                <option>Division 2 – Compliance & Risk</option>
+                <option>Division 3 – Governance</option>
+                <option>Division 4 – Finance & Accounting</option>
+                <option>Division 5 – Tax & Fiscal Services</option>
+                <option>Division 6 – Legal & Corporate Services</option>
+                <option>Division 7 – HR & Talent Services</option>
+                <option>Division 8 – Technology, Digital & IT</option>
+                <option>Division 9 – Legal, Governance & Compliance</option>
+                <option>Division 10 – Specialized Sector Advisory</option>
+                <option>Division 11 – Executive & Board Leadership</option>
+                <option>Multiple Divisions</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" placeholder="Briefly describe your advisory need…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">Send Inquiry</button>
+            <p class="form-note">🔒 Your information is confidential and never shared.</p>
+          </form>
+          <div class="form-success" id="quick-success">
+            <div class="icon">✅</div>
+            <h4>Inquiry Received</h4>
+            <p>Thank you. Our team will contact you within 24 business hours.</p>
+            <div class="inquiry-num" id="quick-num"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <div class="container">
+    <div class="newsletter-strip">
+      <div class="nl-text">
+        <div class="nl-title">SPC Insights & Updates</div>
+        <div class="nl-sub">Regulatory updates, governance trends and strategic advisories — delivered monthly.</div>
+      </div>
+      <form class="nl-form" onsubmit="submitNewsletter(event)">
+        <input class="nl-input form-control" type="email" placeholder="your@email.com" required/>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="footer-logo" onclick="showPage('home')">
+            <div class="nav-logo-icon"><span>SPC</span></div>
+            <div><div class="footer-brand-name">Slimani Precision Consulting</div><div class="footer-brand-tag">Precision. Strategy. Growth.</div></div>
+          </div>
+          <p class="footer-brand-desc">An international advisory firm delivering over 2,000 specialized consulting services to businesses, investors, institutions, and governments across 50+ countries.</p>
+          <div class="footer-social">
+            <div class="social-btn" title="LinkedIn">in</div>
+            <div class="social-btn" title="Twitter">𝕏</div>
+            <div class="social-btn" title="Facebook">f</div>
+            <div class="social-btn" title="Email">@</div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Practice Divisions</div>
+          <span class="footer-link" onclick="showPage('services');selectDivision(0)">Legal Advisory</span>
+          <span class="footer-link" onclick="showPage('services');selectDivision(1)">Compliance & Risk</span>
+          <span class="footer-link" onclick="showPage('services');selectDivision(2)">Governance</span>
+          <span class="footer-link" onclick="showPage('services');selectDivision(3)">Finance & Accounting</span>
+          <span class="footer-link" onclick="showPage('services');selectDivision(4)">Tax & Fiscal</span>
+          <span class="footer-link" onclick="showPage('services');selectDivision(7)">Technology & Digital</span>
+          <span class="footer-link" onclick="showPage('services')">View All 11 Divisions →</span>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Company</div>
+          <span class="footer-link" onclick="showPage('about')">About SPC</span>
+          <span class="footer-link" onclick="showPage('projects')">Projects & Cases</span>
+          <span class="footer-link" onclick="showPage('partners')">Partners</span>
+          <span class="footer-link" onclick="showPage('blog')">Insights & Blog</span>
+          <span class="footer-link" onclick="showPage('portal')">Client Portal</span>
+          <span class="footer-link" onclick="showPage('contact')">Contact Us</span>
+          <span class="footer-link">Download Company Profile</span>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Legal</div>
+          <span class="footer-link">Privacy Policy</span>
+          <span class="footer-link">Terms of Use</span>
+          <span class="footer-link">Legal Notice</span>
+          <span class="footer-link">Cookie Policy</span>
+          <span class="footer-link">Confidentiality</span>
+          <div class="footer-col-title" style="margin-top:24px">Contact</div>
+          <span class="footer-link">contact@spc-advisory.com</span>
+          <span class="footer-link" onclick="showPage('contact')">Request Consultation →</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2025 Slimani Precision Consulting (SPC). All rights reserved. International Advisory Firm.</div>
+        <div class="footer-legal">
+          <a>Privacy</a><a>Terms</a><a>Legal Notice</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════
+     PAGE: ABOUT
+══════════════════════════════════════════════════════ -->
+<div id="page-about" class="page">
+  <div class="about-hero">
+    <div class="about-hero-inner container">
+      <div>
+        <span class="section-label" style="color:var(--c-gold)">About SPC</span>
+        <h1 class="display-xl" style="color:#fff;margin-bottom:20px">International Precision Advisory</h1>
+        <p style="color:rgba(255,255,255,.65);font-size:1.05rem;line-height:1.75;max-width:560px;margin-bottom:32px">Slimani Precision Consulting (SPC) is an international consulting and advisory firm providing strategic, legal, governance, compliance, financial, digital transformation, HR, and sector-specific advisory services to businesses, investors, institutions, governments, and international organizations worldwide.</p>
+        <div style="display:flex;gap:14px;flex-wrap:wrap">
+          <a class="btn btn-gold" onclick="showPage('contact')">Request Advisory</a>
+          <a class="btn btn-outline">Download Profile</a>
+        </div>
+      </div>
+      <div class="about-badge-stack">
+        <div class="about-badge"><span class="ab-icon">🌍</span><div class="ab-text">International Presence in 50+ Countries</div></div>
+        <div class="about-badge"><span class="ab-icon">📋</span><div class="ab-text">2,000+ Specialized Services</div></div>
+        <div class="about-badge"><span class="ab-icon">🏛️</span><div class="ab-text">Serving Governments & Institutions</div></div>
+        <div class="about-badge"><span class="ab-icon">⚖️</span><div class="ab-text">Legal, Compliance & Governance Excellence</div></div>
+        <div class="about-badge"><span class="ab-icon">🤝</span><div class="ab-text">Trusted by Investors & Businesses</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MISSION VISION VALUES -->
+  <section class="section">
+    <div class="container">
+      <div class="mvv-grid">
+        <div class="mvv-card fade-in">
+          <div class="mvv-icon">🎯</div>
+          <h3 class="display-md" style="margin-bottom:12px">Our Mission</h3>
+          <div class="gold-line"></div>
+          <p style="color:var(--c-text-mid);line-height:1.75">To deliver precision advisory services that empower businesses, investors, institutions, and governments to navigate complexity, achieve regulatory excellence, and realize their strategic objectives with confidence.</p>
+        </div>
+        <div class="mvv-card fade-in">
+          <div class="mvv-icon">🔭</div>
+          <h3 class="display-md" style="margin-bottom:12px">Our Vision</h3>
+          <div class="gold-line"></div>
+          <p style="color:var(--c-text-mid);line-height:1.75">To become the world's most trusted international advisory firm — recognized for precision, integrity, and the transformative impact of our work across every sector and jurisdiction we serve.</p>
+        </div>
+        <div class="mvv-card fade-in">
+          <div class="mvv-icon">⭐</div>
+          <h3 class="display-md" style="margin-bottom:12px">Our Approach</h3>
+          <div class="gold-line"></div>
+          <p style="color:var(--c-text-mid);line-height:1.75">Every engagement is structured with clear scope, defined deliverables, and measurable outcomes. We combine deep expertise with rigorous methodology — ensuring clients receive institutional-grade advisory that creates lasting value.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="section section-alt">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:48px">
+        <span class="section-label">Our Foundations</span>
+        <h2 class="display-lg">Core Values</h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-item"><div class="value-icon">🎯</div><div class="value-name">Precision</div><div class="value-desc">Exactness in every deliverable and recommendation</div></div>
+        <div class="value-item"><div class="value-icon">🤝</div><div class="value-name">Integrity</div><div class="value-desc">Unconditional ethical standards in all engagements</div></div>
+        <div class="value-item"><div class="value-icon">🌍</div><div class="value-name">Global Mindset</div><div class="value-desc">International perspective, local expertise</div></div>
+        <div class="value-item"><div class="value-icon">📊</div><div class="value-name">Excellence</div><div class="value-desc">Institutional-grade quality in all we produce</div></div>
+        <div class="value-item"><div class="value-icon">⚡</div><div class="value-name">Agility</div><div class="value-desc">Responsive and adaptive to dynamic environments</div></div>
+        <div class="value-item"><div class="value-icon">🔒</div><div class="value-name">Confidentiality</div><div class="value-desc">Client information protected without exception</div></div>
+        <div class="value-item"><div class="value-icon">🌱</div><div class="value-name">Sustainability</div><div class="value-desc">ESG principles embedded in advisory approach</div></div>
+        <div class="value-item"><div class="value-icon">💡</div><div class="value-name">Innovation</div><div class="value-desc">Continuously evolving methodologies and tools</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER MESSAGE -->
+  <section class="section">
+    <div class="container">
+      <div class="founder-section">
+        <div>
+          <div class="founder-card">
+            <div class="founder-avatar">S</div>
+            <div class="founder-name">Slimani</div>
+            <div class="founder-title">Founder & Managing Director</div>
+            <div style="display:flex;gap:8px;justify-content:center;margin:12px 0;flex-wrap:wrap">
+              <span class="badge badge-gold">International Advisory</span>
+              <span class="badge badge-gold">Legal & Compliance</span>
+            </div>
+            <div class="founder-quote">"Precision is not a constraint — it is the foundation of every decision that creates lasting value. SPC was built on the belief that every client deserves advisory of the highest caliber, structured with clarity, delivered with integrity."</div>
+          </div>
+        </div>
+        <div>
+          <span class="section-label">From the Founder</span>
+          <h2 class="display-lg" style="margin-bottom:20px">A Message from Our Founder</h2>
+          <div class="gold-line"></div>
+          <p style="color:var(--c-text-mid);line-height:1.8;margin-bottom:18px">SPC was founded on a simple but powerful belief: that businesses, investors, and institutions deserve advisory services of true precision — not generalities, not vague recommendations, but structured, actionable, professionally delivered solutions.</p>
+          <p style="color:var(--c-text-mid);line-height:1.8;margin-bottom:18px">We built SPC to be different from traditional consulting firms. Our 2,000+ service catalog is not a marketing number — it reflects the depth of expertise our teams bring to every engagement, across every division, in every jurisdiction we operate.</p>
+          <p style="color:var(--c-text-mid);line-height:1.8;margin-bottom:28px">Whether you are a startup navigating your first regulatory challenge, an institution requiring governance transformation, or a multinational structuring a cross-border investment — SPC delivers the precision you need to succeed.</p>
+          <div class="badge badge-gold" style="font-size:.82rem;padding:8px 18px">International Advisory Firm · 11 Divisions · 2,000+ Services</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOBAL REACH -->
+  <section class="section section-alt">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:48px">
+        <span class="section-label">Global Presence</span>
+        <h2 class="display-lg">Our International Reach</h2>
+        <p class="section-subtitle" style="margin:0 auto">Advisory capabilities spanning multiple continents, jurisdictions and regulatory environments.</p>
+      </div>
+      <div class="reach-stats">
+        <div class="reach-stat fade-in"><div class="reach-num">50+</div><div class="reach-label">Countries Served</div></div>
+        <div class="reach-stat fade-in"><div class="reach-num">11</div><div class="reach-label">Practice Divisions</div></div>
+        <div class="reach-stat fade-in"><div class="reach-num">2,000+</div><div class="reach-label">Specialized Services</div></div>
+        <div class="reach-stat fade-in"><div class="reach-num">3</div><div class="reach-label">Operating Languages</div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding:40px 0">
+        <div class="footer-copy">© 2025 Slimani Precision Consulting (SPC). All rights reserved.</div>
+        <div style="display:flex;gap:16px">
+          <a class="btn btn-gold btn-sm" onclick="showPage('contact')">Book Consultation</a>
+          <span class="footer-link" onclick="showPage('home')" style="display:flex;align-items:center">← Back to Home</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════
+     PAGE: SERVICES
+══════════════════════════════════════════════════════ -->
+<div id="page-services" class="page">
+  <div class="about-hero">
+    <div class="container">
+      <span class="section-label" style="color:var(--c-gold)">Our Services</span>
+      <h1 class="display-xl" style="color:#fff;margin-bottom:16px">2,000+ Specialized Consulting Services</h1>
+      <p style="color:rgba(255,255,255,.65);max-width:620px;line-height:1.75">Organized across 11 professional practice divisions — covering every advisory need from a single document to a full-scale enterprise transformation program.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="services-header">
+        <div class="services-count-badge">📋 More than 2,000 specialized consulting services available through our professional service catalog</div>
+      </div>
+
+      <!-- DIVISION TABS -->
+      <div class="divisions-tabs" id="divisionTabs">
+        <button class="div-tab active" onclick="selectDivision(0)">⚖️ Legal Advisory</button>
+        <button class="div-tab" onclick="selectDivision(1)">🛡️ Compliance & Risk</button>
+        <button class="div-tab" onclick="selectDivision(2)">🏛️ Governance</button>
+        <button class="div-tab" onclick="selectDivision(3)">💰 Finance & Accounting</button>
+        <button class="div-tab" onclick="selectDivision(4)">🧾 Tax & Fiscal</button>
+        <button class="div-tab" onclick="selectDivision(5)">📋 Legal & Corporate</button>
+        <button class="div-tab" onclick="selectDivision(6)">👥 HR & Talent</button>
+        <button class="div-tab" onclick="selectDivision(7)">💻 Technology & Digital</button>
+        <button class="div-tab" onclick="selectDivision(8)">🌐 LGC Services</button>
+        <button class="div-tab" onclick="selectDivision(9)">🌱 Sector Advisory</button>
+        <button class="div-tab" onclick="selectDivision(10)">👔 Executive Leadership</button>
+      </div>
+
+      <!-- DIVISION PANELS -->
+      <div id="divisionPanels"></div>
+
+      <div class="services-cta">
+        <p style="color:var(--c-text-mid);margin-bottom:20px">Don't see exactly what you need? We have 2,000+ services — contact us to find the right solution.</p>
+        <a class="btn btn-gold btn-lg" onclick="showPage('contact')">Request a Custom Advisory</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding:40px 0">
+        <div class="footer-copy">© 2025 Slimani Precision Consulting (SPC). All rights reserved.</div>
+        <a class="btn btn-gold btn-sm" onclick="showPage('contact')">Book Consultation</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════
+     PAGE: INDUSTRIES
+══════════════════════════════════════════════════════ -->
+<div id="page-industries" class="page">
+  <div class="about-hero">
+    <div class="container">
+      <span class="section-label" style="color:var(--c-gold)">Sectors</span>
+      <h1 class="display-xl" style="color:#fff;margin-bottom:16px">Industries We Serve</h1>
+      <p style="color:rgba(255,255,255,.65);max-width:560px;line-height:1.75">Deep sector expertise across 9 major industries — delivering advisory solutions that respect each sector's unique regulatory, operational and strategic context.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="industries-grid">
+        <div class="industry-card" style="padding:44px 36px">
+          <span class="ind-icon">🌾</span>
+          <div class="ind-name">Agriculture & Agribusiness</div>
+          <div class="ind-desc">From farm feasibility studies to food systems advisory, agri-finance, precision agriculture, export readiness and rural development programs. SPC delivers 40+ specialized agriculture services.</div>
+          <span class="ind-tag">40+ Services Available</span>
+        </div>
+        <div class="industry-card" style="padding:44px 36px">
+          <span class="ind-icon">⚡</span>
+          <div class="ind-name">Energy & Natural Resources</div>
+          <div class="ind-desc">Energy project advisory, regulatory compliance, investment structuring, ESG integration, renewable energy transition strategy and natural resources governance.</div>
+          <span class="ind-tag">Sector Advisory Division</span>
+        </div>
+        <div class="industry-card" style="padding:44px 36px">
+          <span class="ind-icon">🏭</span>
+          <div class="ind-name">Manufacturing & Industry</div>
+          <div class="ind-desc">Operational excellence, supply chain advisory, ERP implementation support, workforce management, compliance frameworks and quality management systems.</div>
+          <span class="ind-tag">Cross-Division Coverage</span>
+        </div>
+        <div class="industry-card" style="padding:44px 36px">
+          <span class="ind-icon">🏗️</span>
+          <div class="ind-name">Infrastructure & Construction</div>
+          <div class="ind-desc">PPP advisory, project finance structuring, EPC contract support, regulatory approvals, project governance and government relations for large-scale infrastructure.</div>
+          <span class="ind-tag">Infrastructure Advisory</span>
+        </div>
+        <div class="industry-card" style="padding:44px 36px">
+          <span class="ind-icon">🏦</span>
+          <div class="ind-name">Financial Services & Banking</div>
+          <div class="ind-desc">Banking advisory, AML/KYC frameworks, regulatory compliance, FATF alignment, fintech strategy, investment advisory and financial institution governance.</div>
+          <span class="ind-tag">Priority Sector</span>
+        </div>
+        <div class="industry-card" style="padding:44px 36px">
+          <span class="ind-icon">🏥</span>
+          <div class="ind-name">Healthcare & Life Sciences</div>
+          <div class="ind-desc">Hospital management consulting, medical licensing, healthcare compliance, clinical trial advisory, pharma market entry and healthcare system design.</div>
+          <span class="ind-tag">40+ Services Available</span>
+        </div>
+        <div class="industry-card" style="padding:44px 36px">
+          <span class="ind-icon">🏛️</span>
+          <div class="ind-name">Public Sector & Government</div>
+          <div class="ind-desc">Institutional reform, public governance design, procurement advisory, capacity building, public finance management and government-to-government advisory.</div>
+          <span class="ind-tag">Government Advisory</span>
+        </div>
+        <div class="industry-card" style="padding:44px 36px">
+          <span class="ind-icon">🌐</span>
+          <div class="ind-name">NGOs & International Organizations</div>
+          <div class="ind-desc">Compliance frameworks, governance advisory, donor reporting standards, program management, financial controls and institutional capacity building.</div>
+          <span class="ind-tag">International Organizations</span>
+        </div>
+        <div class="industry-card" style="padding:44px 36px">
+          <span class="ind-icon">💡</span>
+          <div class="ind-name">Technology & Innovation</div>
+          <div class="ind-desc">Digital strategy, product advisory, IT governance frameworks, startup legal and compliance, technology M&A advisory and cyber governance.</div>
+          <span class="ind-tag">Digital Division</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding:40px 0">
+        <div class="footer-copy">© 2025 Slimani Precision Consulting (SPC). All rights reserved.</div>
+        <a class="btn btn-gold btn-sm" onclick="showPage('contact')">Book Consultation</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════
+     PAGE: PROJECTS
+══════════════════════════════════════════════════════ -->
+<div id="page-projects" class="page">
+  <div class="projects-hero">
+    <div class="container">
+      <span class="section-label" style="color:var(--c-gold)">Case Studies</span>
+      <h1 class="display-xl" style="color:#fff;margin-bottom:16px">Projects & Success Stories</h1>
+      <p style="color:rgba(255,255,255,.65);max-width:540px;line-height:1.75">Selected case studies demonstrating the depth, breadth and impact of SPC's advisory engagements across sectors and jurisdictions.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="project-filters">
+        <button class="pf-btn active" onclick="filterProjects('all',this)">All</button>
+        <button class="pf-btn" onclick="filterProjects('legal',this)">Legal</button>
+        <button class="pf-btn" onclick="filterProjects('compliance',this)">Compliance</button>
+        <button class="pf-btn" onclick="filterProjects('governance',this)">Governance</button>
+        <button class="pf-btn" onclick="filterProjects('finance',this)">Finance</button>
+        <button class="pf-btn" onclick="filterProjects('digital',this)">Digital</button>
+        <button class="pf-btn" onclick="filterProjects('hr',this)">HR</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+        <div class="project-card" data-cat="compliance">
+          <div class="project-img"><span class="project-img-icon">🛡️</span><div class="project-img-overlay"></div></div>
+          <div class="project-body">
+            <div class="project-cat">Compliance & Risk</div>
+            <div class="project-title">Enterprise AML Program Design for a Regional Bank</div>
+            <div class="project-desc">Full AML/KYC framework design including risk scoring model, transaction monitoring rules, SAR procedures and FATF alignment for a mid-size banking institution.</div>
+            <div class="project-tags"><span class="project-tag">AML</span><span class="project-tag">KYC</span><span class="project-tag">FATF</span><span class="project-tag">Banking</span></div>
+            <div class="project-metrics">
+              <div class="pm"><div class="pm-val">6mo</div><div class="pm-label">Duration</div></div>
+              <div class="pm"><div class="pm-val">40+</div><div class="pm-label">Deliverables</div></div>
+              <div class="pm"><div class="pm-val">100%</div><div class="pm-label">FATF Ready</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-cat="governance">
+          <div class="project-img"><span class="project-img-icon">🏛️</span><div class="project-img-overlay"></div></div>
+          <div class="project-body">
+            <div class="project-cat">Corporate Governance</div>
+            <div class="project-title">Board Governance Transformation for a Family-Owned Group</div>
+            <div class="project-desc">Comprehensive governance redesign including board charter, committee structures, director induction programs and governance audit framework.</div>
+            <div class="project-tags"><span class="project-tag">Board Advisory</span><span class="project-tag">Governance</span><span class="project-tag">Family Business</span></div>
+            <div class="project-metrics">
+              <div class="pm"><div class="pm-val">4mo</div><div class="pm-label">Duration</div></div>
+              <div class="pm"><div class="pm-val">25+</div><div class="pm-label">Deliverables</div></div>
+              <div class="pm"><div class="pm-val">3</div><div class="pm-label">Countries</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-cat="legal">
+          <div class="project-img"><span class="project-img-icon">⚖️</span><div class="project-img-overlay"></div></div>
+          <div class="project-body">
+            <div class="project-cat">Legal Advisory</div>
+            <div class="project-title">Cross-Border Corporate Structuring for International Investment</div>
+            <div class="project-desc">Multi-jurisdiction corporate restructuring including holding company setup, shareholder agreements, tax structuring and regulatory compliance across 3 jurisdictions.</div>
+            <div class="project-tags"><span class="project-tag">Corporate Law</span><span class="project-tag">Structuring</span><span class="project-tag">M&A</span></div>
+            <div class="project-metrics">
+              <div class="pm"><div class="pm-val">3mo</div><div class="pm-label">Duration</div></div>
+              <div class="pm"><div class="pm-val">15+</div><div class="pm-label">Contracts</div></div>
+              <div class="pm"><div class="pm-val">3</div><div class="pm-label">Jurisdictions</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-cat="digital">
+          <div class="project-img"><span class="project-img-icon">💻</span><div class="project-img-overlay"></div></div>
+          <div class="project-body">
+            <div class="project-cat">Digital Transformation</div>
+            <div class="project-title">Enterprise Digital Transformation Roadmap for a Manufacturing Group</div>
+            <div class="project-desc">Full digital strategy including ERP selection advisory, process automation roadmap, data governance framework and digital PMO setup.</div>
+            <div class="project-tags"><span class="project-tag">ERP</span><span class="project-tag">Automation</span><span class="project-tag">Data Governance</span></div>
+            <div class="project-metrics">
+              <div class="pm"><div class="pm-val">8mo</div><div class="pm-label">Duration</div></div>
+              <div class="pm"><div class="pm-val">30+</div><div class="pm-label">Deliverables</div></div>
+              <div class="pm"><div class="pm-val">40%</div><div class="pm-label">Process Gain</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-cat="hr">
+          <div class="project-img"><span class="project-img-icon">👥</span><div class="project-img-overlay"></div></div>
+          <div class="project-body">
+            <div class="project-cat">HR & Organization</div>
+            <div class="project-title">Post-Merger HR Integration for a Financial Institution</div>
+            <div class="project-desc">Full HR integration advisory including workforce planning, organizational redesign, compensation harmonization and talent retention strategy.</div>
+            <div class="project-tags"><span class="project-tag">HR Strategy</span><span class="project-tag">M&A Integration</span><span class="project-tag">Org Design</span></div>
+            <div class="project-metrics">
+              <div class="pm"><div class="pm-val">5mo</div><div class="pm-label">Duration</div></div>
+              <div class="pm"><div class="pm-val">2</div><div class="pm-label">Entities Merged</div></div>
+              <div class="pm"><div class="pm-val">500+</div><div class="pm-label">Employees</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-card" data-cat="finance">
+          <div class="project-img"><span class="project-img-icon">💰</span><div class="project-img-overlay"></div></div>
+          <div class="project-body">
+            <div class="project-cat">Finance & Investment Advisory</div>
+            <div class="project-title">Investor Readiness & Financial Modeling for Agriculture Fund</div>
+            <div class="project-desc">Full investor readiness package including financial models, valuation reports, due diligence support and fundraising documentation for a regional agribusiness fund.</div>
+            <div class="project-tags"><span class="project-tag">Financial Model</span><span class="project-tag">Due Diligence</span><span class="project-tag">Agribusiness</span></div>
+            <div class="project-metrics">
+              <div class="pm"><div class="pm-val">3mo</div><div class="pm-label">Duration</div></div>
+              <div class="pm"><div class="pm-val">$50M</div><div class="pm-label">Fund Size</div></div>
+              <div class="pm"><div class="pm-val">A</div><div class="pm-label">DD Grade</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding:40px 0">
+        <div class="footer-copy">© 2025 Slimani Precision Consulting (SPC). All rights reserved.</div>
+        <a class="btn btn-gold btn-sm" onclick="showPage('contact')">Book Consultation</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════
+     PAGE: PARTNERS
+══════════════════════════════════════════════════════ -->
+<div id="page-partners" class="page">
+  <div class="partners-hero">
+    <div class="container">
+      <span class="section-label" style="color:var(--c-gold)">Partnerships</span>
+      <h1 class="display-xl" style="color:#fff;margin-bottom:16px">Strategic Partners & Alliances</h1>
+      <p style="color:rgba(255,255,255,.65);max-width:540px;line-height:1.75">SPC operates through a global network of strategic partners, professional alliances, and international networks — extending our advisory reach across jurisdictions and sectors.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <span class="section-label">International Network</span>
+      <h2 class="display-lg" style="margin-bottom:40px">Our Partner Network</h2>
+      <div class="partner-logos">
+        <div class="partner-logo-card"><div class="partner-icon">🏛️</div><div class="partner-name">Legal Alliance Partners</div><div class="partner-type">Law Firms · 15+ Jurisdictions</div><div class="partner-badge">Strategic Partner</div></div>
+        <div class="partner-logo-card"><div class="partner-icon">🌐</div><div class="partner-name">International Compliance Network</div><div class="partner-type">AML/CFT · FATF Specialists</div><div class="partner-badge">Professional Alliance</div></div>
+        <div class="partner-logo-card"><div class="partner-icon">💰</div><div class="partner-name">Finance & Investment Partners</div><div class="partner-type">Investment Banks · Advisors</div><div class="partner-badge">Financial Alliance</div></div>
+        <div class="partner-logo-card"><div class="partner-icon">💻</div><div class="partner-name">Technology Advisory Partners</div><div class="partner-type">ERP · CRM · Digital Platforms</div><div class="partner-badge">Tech Partnership</div></div>
+        <div class="partner-logo-card"><div class="partner-icon">🏥</div><div class="partner-name">Healthcare Advisory Network</div><div class="partner-type">Medical · Life Sciences</div><div class="partner-badge">Sector Alliance</div></div>
+        <div class="partner-logo-card"><div class="partner-icon">🌾</div><div class="partner-name">Agribusiness Network</div><div class="partner-type">Agriculture · Food Systems</div><div class="partner-badge">Sector Alliance</div></div>
+        <div class="partner-logo-card"><div class="partner-icon">🏗️</div><div class="partner-name">Infrastructure Partners</div><div class="partner-type">Project Finance · PPP</div><div class="partner-badge">Infrastructure Alliance</div></div>
+        <div class="partner-logo-card"><div class="partner-icon">📚</div><div class="partner-name">Training & Education Partners</div><div class="partner-type">Executive Education · Coaching</div><div class="partner-badge">Education Alliance</div></div>
+      </div>
+      <div class="network-strip">
+        <div class="ns-item"><div class="ns-num">50+</div><div class="ns-label">Countries in Network</div></div>
+        <div class="ns-item"><div class="ns-num">100+</div><div class="ns-label">Partner Organizations</div></div>
+        <div class="ns-item"><div class="ns-num">3</div><div class="ns-label">Language Networks</div></div>
+        <div class="ns-item"><div class="ns-num">11</div><div class="ns-label">Professional Divisions</div></div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container" style="text-align:center">
+      <span class="section-label">Join Our Network</span>
+      <h2 class="display-lg" style="margin-bottom:16px">Become a Partner</h2>
+      <p class="section-subtitle" style="margin:0 auto 32px">We collaborate with law firms, financial institutions, technology companies, and sector specialists who share our commitment to precision advisory.</p>
+      <a class="btn btn-primary btn-lg" onclick="showPage('contact')">Express Partnership Interest</a>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding:40px 0">
+        <div class="footer-copy">© 2025 Slimani Precision Consulting (SPC). All rights reserved.</div>
+        <a class="btn btn-gold btn-sm" onclick="showPage('contact')">Book Consultation</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════
+     PAGE: BLOG
+══════════════════════════════════════════════════════ -->
+<div id="page-blog" class="page">
+  <div class="blog-hero">
+    <div class="container">
+      <span class="section-label" style="color:var(--c-gold)">Insights</span>
+      <h1 class="display-xl" style="color:#fff;margin-bottom:16px">SPC Insights & Perspectives</h1>
+      <p style="color:rgba(255,255,255,.65);max-width:540px;line-height:1.75">Regulatory updates, governance trends, strategic advisories and sector perspectives from the SPC advisory team.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="blog-grid">
+        <div class="blog-card"><div class="blog-img">🛡️</div><div class="blog-body"><div class="blog-cat">Compliance</div><div class="blog-title">FATF 2025 Updates: What Businesses Must Know</div><div class="blog-excerpt">The Financial Action Task Force has issued updated guidance affecting financial institutions and designated non-financial businesses globally. Key compliance actions required.</div></div><div class="blog-footer"><span>June 2025</span><span class="blog-read">Read →</span></div></div>
+        <div class="blog-card"><div class="blog-img">🏛️</div><div class="blog-body"><div class="blog-cat">Governance</div><div class="blog-title">Board Effectiveness: The 5 Governance Gaps Most Companies Miss</div><div class="blog-excerpt">Our governance audit findings reveal five recurring weaknesses in board structures that expose companies to strategic and regulatory risk.</div></div><div class="blog-footer"><span>May 2025</span><span class="blog-read">Read →</span></div></div>
+        <div class="blog-card"><div class="blog-img">💡</div><div class="blog-body"><div class="blog-cat">Digital Strategy</div><div class="blog-title">AI Governance in 2025: A Framework for Boards</div><div class="blog-excerpt">As AI adoption accelerates, boards must establish clear governance frameworks for AI risk, ethics, and accountability. SPC's structured approach.</div></div><div class="blog-footer"><span>April 2025</span><span class="blog-read">Read →</span></div></div>
+        <div class="blog-card"><div class="blog-img">⚖️</div><div class="blog-body"><div class="blog-cat">Legal Advisory</div><div class="blog-title">Cross-Border Contracts: Jurisdiction Selection Strategy</div><div class="blog-excerpt">Selecting the wrong jurisdiction for international contracts creates significant legal exposure. SPC's framework for optimal jurisdiction selection.</div></div><div class="blog-footer"><span>March 2025</span><span class="blog-read">Read →</span></div></div>
+        <div class="blog-card"><div class="blog-img">💰</div><div class="blog-body"><div class="blog-cat">Finance & Investment</div><div class="blog-title">Investor Readiness: The 10 Documents Every Investor Expects</div><div class="blog-excerpt">Before approaching investors, companies must have structured documentation. Our checklist covers the essential investor readiness package.</div></div><div class="blog-footer"><span>February 2025</span><span class="blog-read">Read →</span></div></div>
+        <div class="blog-card"><div class="blog-img">🌾</div><div class="blog-body"><div class="blog-cat">Sector Advisory</div><div class="blog-title">Agriculture Finance: Structuring Bankable Agri Projects</div><div class="blog-excerpt">Agricultural investment requires specialized financial structuring. SPC's methodology for creating bankable business plans for agribusiness investments.</div></div><div class="blog-footer"><span>January 2025</span><span class="blog-read">Read →</span></div></div>
+      </div>
+    </div>
+  </section>
+  <div class="container">
+    <div class="newsletter-strip">
+      <div class="nl-text"><div class="nl-title">Subscribe to SPC Insights</div><div class="nl-sub">Monthly regulatory updates, governance trends and strategic advisories.</div></div>
+      <form class="nl-form" onsubmit="submitNewsletter(event)"><input class="nl-input" type="email" placeholder="your@email.com" required/><button type="submit" class="btn btn-primary">Subscribe</button></form>
+    </div>
+  </div>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding:40px 0">
+        <div class="footer-copy">© 2025 Slimani Precision Consulting (SPC). All rights reserved.</div>
+        <a class="btn btn-gold btn-sm" onclick="showPage('contact')">Book Consultation</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════
+     PAGE: CONTACT
+══════════════════════════════════════════════════════ -->
+<div id="page-contact" class="page">
+  <div class="about-hero">
+    <div class="container">
+      <span class="section-label" style="color:var(--c-gold)">Contact SPC</span>
+      <h1 class="display-xl" style="color:#fff;margin-bottom:16px">Start Your Advisory Journey</h1>
+      <p style="color:rgba(255,255,255,.65);max-width:540px;line-height:1.75">Select the type of inquiry below and complete the form. Our advisory team will respond within 24 business hours.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <div class="contact-info-title">SPC Advisory Desk</div>
+          <div class="contact-item"><div class="ci-icon">📧</div><div><div class="ci-label">Email</div><div class="ci-value">contact@spc-advisory.com</div></div></div>
+          <div class="contact-item"><div class="ci-icon">🌐</div><div><div class="ci-label">Languages</div><div class="ci-value">English · Français · العربية</div></div></div>
+          <div class="contact-item"><div class="ci-icon">⏱️</div><div><div class="ci-label">Response</div><div class="ci-value">24 business hours</div></div></div>
+          <div class="contact-item"><div class="ci-icon">🔒</div><div><div class="ci-label">Confidentiality</div><div class="ci-value">All inquiries are strictly confidential</div></div></div>
+          <div style="margin-top:28px;padding:20px;background:rgba(184,151,90,.1);border:1px solid rgba(184,151,90,.2);border-radius:var(--radius-md)">
+            <div style="font-size:.75rem;color:var(--c-gold);font-weight:700;letter-spacing:.08em;margin-bottom:10px">ENGAGEMENT TYPES</div>
+            <div style="font-size:.82rem;color:rgba(255,255,255,.65);line-height:1.9">
+              ✓ Single-service engagements<br>
+              ✓ Project-based mandates<br>
+              ✓ Monthly retainer agreements<br>
+              ✓ Multi-division programs<br>
+              ✓ Strategic advisory partnerships
+            </div>
+          </div>
+        </div>
+        <div class="form-panel">
+          <div class="form-tabs">
+            <button class="form-tab active" onclick="switchFormTab('inquiry',this)">General Inquiry</button>
+            <button class="form-tab" onclick="switchFormTab('service',this)">Service Request</button>
+            <button class="form-tab" onclick="switchFormTab('booking',this)">Book Consultation</button>
+            <button class="form-tab" onclick="switchFormTab('lead',this)">Lead Form</button>
+          </div>
+
+          <!-- GENERAL INQUIRY -->
+          <div class="form-content active" id="form-inquiry">
+            <form onsubmit="submitForm(event,'inquiry')">
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">Full Name <span class="req">*</span></label><input class="form-control" type="text" required placeholder="Your full name"/></div>
+                <div class="form-group"><label class="form-label">Title / Position</label><input class="form-control" type="text" placeholder="CEO, CFO, Director…"/></div>
+              </div>
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">Organization <span class="req">*</span></label><input class="form-control" type="text" required placeholder="Company or institution"/></div>
+                <div class="form-group"><label class="form-label">Country <span class="req">*</span></label>
+                  <select class="form-control" required>
+                    <option value="">— Select Country —</option>
+                    <option>Algeria</option><option>Bahrain</option><option>Egypt</option><option>France</option><option>Germany</option><option>Jordan</option><option>Kuwait</option><option>Lebanon</option><option>Libya</option><option>Morocco</option><option>Mauritania</option><option>Oman</option><option>Qatar</option><option>Saudi Arabia</option><option>Senegal</option><option>Tunisia</option><option>UAE</option><option>United Kingdom</option><option>United States</option><option>Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">Email <span class="req">*</span></label><input class="form-control" type="email" required placeholder="your@email.com"/></div>
+                <div class="form-group"><label class="form-label">Phone</label><input class="form-control" type="tel" placeholder="+1 234 567 8900"/></div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Organization Type <span class="req">*</span></label>
+                <select class="form-control" required>
+                  <option value="">— Select Type —</option>
+                  <option>Private Company</option><option>Listed Company / Public Corp</option><option>Investment Fund / PE / VC</option><option>Bank / Financial Institution</option><option>Government Entity</option><option>International Organization</option><option>NGO / Non-Profit</option><option>Startup</option><option>Family Business</option><option>Individual / Entrepreneur</option><option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Division of Interest</label>
+                <select class="form-control">
+                  <option value="">— Select Division —</option>
+                  <option>Division 1 – Legal Advisory (Services 1–200)</option>
+                  <option>Division 2 – Compliance & Risk (Services 201–400)</option>
+                  <option>Division 3 – Governance (Services 401–600)</option>
+                  <option>Division 4 – Finance & Accounting (Services 601–800)</option>
+                  <option>Division 5 – Tax & Fiscal Services (Services 801–1000)</option>
+                  <option>Division 6 – Legal & Corporate Services (Services 1001–1200)</option>
+                  <option>Division 7 – HR & Talent Services (Services 1201–1400)</option>
+                  <option>Division 8 – Technology, Digital & IT (Services 1401–1600)</option>
+                  <option>Division 9 – Legal, Governance & Compliance (Services 1561–1700)</option>
+                  <option>Division 10 – Specialized Sector Advisory (Services 1701–1900)</option>
+                  <option>Division 11 – Executive & Board Leadership (Services 1901+)</option>
+                  <option>Multiple Divisions / Not Yet Determined</option>
+                </select>
+              </div>
+              <div class="form-group"><label class="form-label">Your Inquiry <span class="req">*</span></label><textarea class="form-control" required placeholder="Please describe your advisory need or question…"></textarea></div>
+              <div class="form-group">
+                <label class="form-label">How did you hear about SPC?</label>
+                <select class="form-control">
+                  <option value="">— Select Source —</option>
+                  <option>LinkedIn</option><option>Web Search</option><option>Referral</option><option>Conference / Event</option><option>SPC Website</option><option>Partner Network</option><option>Other</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit btn-lg">Submit Inquiry</button>
+              <p class="form-note">🔒 All information is treated as strictly confidential.</p>
+            </form>
+            <div class="form-success" id="inquiry-success"><div class="icon">✅</div><h4>Inquiry Received</h4><p>Thank you. An SPC advisor will contact you within 24 business hours.</p><div class="inquiry-num" id="inquiry-num"></div></div>
+          </div>
+
+          <!-- SERVICE REQUEST -->
+          <div class="form-content" id="form-service">
+            <form onsubmit="submitForm(event,'service')">
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">Full Name <span class="req">*</span></label><input class="form-control" type="text" required/></div>
+                <div class="form-group"><label class="form-label">Organization <span class="req">*</span></label><input class="form-control" type="text" required/></div>
+              </div>
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">Email <span class="req">*</span></label><input class="form-control" type="email" required/></div>
+                <div class="form-group"><label class="form-label">Country <span class="req">*</span></label>
+                  <select class="form-control" required><option value="">— Select —</option><option>Algeria</option><option>Bahrain</option><option>Egypt</option><option>France</option><option>Germany</option><option>Jordan</option><option>Kuwait</option><option>Lebanon</option><option>Libya</option><option>Morocco</option><option>Oman</option><option>Qatar</option><option>Saudi Arabia</option><option>Tunisia</option><option>UAE</option><option>Other</option></select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Practice Division <span class="req">*</span></label>
+                <select class="form-control" required>
+                  <option value="">— Select Division —</option>
+                  <option>Division 1 – Legal Advisory</option>
+                  <option>Division 2 – Compliance & Risk</option>
+                  <option>Division 3 – Governance</option>
+                  <option>Division 4 – Finance & Accounting</option>
+                  <option>Division 5 – Tax & Fiscal Services</option>
+                  <option>Division 6 – Legal & Corporate Services</option>
+                  <option>Division 7 – HR & Talent Services</option>
+                  <option>Division 8 – Technology, Digital & IT</option>
+                  <option>Division 9 – Legal, Governance & Compliance</option>
+                  <option>Division 10 – Specialized Sector Advisory</option>
+                  <option>Division 11 – Executive & Board Leadership</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Service Category <span class="req">*</span></label>
+                <select class="form-control" required>
+                  <option value="">— Select Category —</option>
+                  <option>Contract Services</option><option>Corporate Law</option><option>Employment Law</option><option>AML / KYC</option><option>Regulatory Compliance</option><option>Board Governance</option><option>Bookkeeping & Accounting</option><option>Financial Reporting</option><option>Tax Compliance</option><option>Tax Planning</option><option>HR Strategy</option><option>Talent Acquisition</option><option>IT Strategy</option><option>Digital Transformation</option><option>Agriculture Advisory</option><option>Healthcare Advisory</option><option>CEO / Board Advisory</option><option>Corporate Strategy</option><option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Service Code (if known)</label>
+                <input class="form-control" type="text" placeholder="e.g. LEG-CON-001, COM-AML-241…"/>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Preferred Engagement Model</label>
+                <select class="form-control">
+                  <option value="">— Select Model —</option>
+                  <option>Fixed-Fee Project</option><option>Monthly Retainer</option><option>Hourly Advisory</option><option>Success Fee</option><option>Strategic Mandate</option><option>To Be Discussed</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Estimated Timeline</label>
+                <select class="form-control">
+                  <option value="">— Select —</option>
+                  <option>Urgent (within 1 week)</option><option>1–4 weeks</option><option>1–3 months</option><option>3–6 months</option><option>6+ months</option><option>Ongoing / Retainer</option>
+                </select>
+              </div>
+              <div class="form-group"><label class="form-label">Service Description <span class="req">*</span></label><textarea class="form-control" required placeholder="Describe the service(s) you need…"></textarea></div>
+              <button type="submit" class="btn btn-primary form-submit btn-lg">Submit Service Request</button>
+              <p class="form-note">🔒 Confidential. An advisor will contact you within 24 hours.</p>
+            </form>
+            <div class="form-success" id="service-success"><div class="icon">✅</div><h4>Service Request Received</h4><p>Your service request has been logged. Reference number:</p><div class="inquiry-num" id="service-num"></div></div>
+          </div>
+
+          <!-- BOOK CONSULTATION -->
+          <div class="form-content" id="form-booking">
+            <form onsubmit="submitForm(event,'booking')">
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">Full Name <span class="req">*</span></label><input class="form-control" type="text" required/></div>
+                <div class="form-group"><label class="form-label">Title</label><input class="form-control" type="text" placeholder="Your title or role"/></div>
+              </div>
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">Email <span class="req">*</span></label><input class="form-control" type="email" required/></div>
+                <div class="form-group"><label class="form-label">Phone <span class="req">*</span></label><input class="form-control" type="tel" required/></div>
+              </div>
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">Organization <span class="req">*</span></label><input class="form-control" type="text" required/></div>
+                <div class="form-group"><label class="form-label">Country <span class="req">*</span></label><select class="form-control" required><option value="">— Select —</option><option>Algeria</option><option>Bahrain</option><option>Egypt</option><option>France</option><option>Jordan</option><option>Kuwait</option><option>Libya</option><option>Morocco</option><option>Oman</option><option>Qatar</option><option>Saudi Arabia</option><option>Tunisia</option><option>UAE</option><option>Other</option></select></div>
+              </div>
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">Preferred Date</label><input class="form-control" type="date"/></div>
+                <div class="form-group"><label class="form-label">Preferred Time</label>
+                  <select class="form-control">
+                    <option value="">— Select Time —</option>
+                    <option>Morning (8:00–10:00)</option><option>Late Morning (10:00–12:00)</option><option>Afternoon (14:00–16:00)</option><option>Late Afternoon (16:00–18:00)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Consultation Type <span class="req">*</span></label>
+                <select class="form-control" required>
+                  <option value="">— Select —</option>
+                  <option>Video Call (Zoom / Teams)</option><option>Phone Call</option><option>In-Person Meeting</option><option>Written Briefing</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Advisory Domain <span class="req">*</span></label>
+                <select class="form-control" required>
+                  <option value="">— Select Domain —</option>
+                  <option>Legal Advisory</option><option>Compliance & Risk</option><option>Corporate Governance</option><option>Finance & Accounting</option><option>Tax Strategy</option><option>HR & Organization</option><option>Technology & Digital</option><option>Sector Advisory</option><option>Executive & Board Advisory</option><option>International Expansion</option><option>General Business Strategy</option>
+                </select>
+              </div>
+              <div class="form-group"><label class="form-label">Consultation Objective <span class="req">*</span></label><textarea class="form-control" required placeholder="What is the main objective of this consultation?"></textarea></div>
+              <button type="submit" class="btn btn-gold form-submit btn-lg">Book Consultation</button>
+              <p class="form-note">🔒 Our advisor will confirm your appointment within 24 hours.</p>
+            </form>
+            <div class="form-success" id="booking-success"><div class="icon">📅</div><h4>Consultation Request Submitted</h4><p>An SPC advisor will confirm your appointment within 24 business hours.</p><div class="inquiry-num" id="booking-num"></div></div>
+          </div>
+
+          <!-- LEAD FORM -->
+          <div class="form-content" id="form-lead">
+            <form onsubmit="submitForm(event,'lead')">
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">First Name <span class="req">*</span></label><input class="form-control" type="text" required/></div>
+                <div class="form-group"><label class="form-label">Last Name <span class="req">*</span></label><input class="form-control" type="text" required/></div>
+              </div>
+              <div class="form-row">
+                <div class="form-group"><label class="form-label">Email <span class="req">*</span></label><input class="form-control" type="email" required/></div>
+                <div class="form-group"><label class="form-label">Phone <span class="req">*</span></label><input class="form-control" type="tel" required/></div>
+              </div>
+              <div class="form-group"><label class="form-label">Company / Institution <span class="req">*</span></label><input class="form-control" type="text" required/></div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Industry <span class="req">*</span></label>
+                  <select class="form-control" required>
+                    <option value="">— Select —</option>
+                    <option>Agriculture</option><option>Banking / Finance</option><option>Energy</option><option>Government / Public Sector</option><option>Healthcare</option><option>Infrastructure</option><option>Manufacturing</option><option>NGO / International Org</option><option>Real Estate</option><option>Technology</option><option>Trade & Commerce</option><option>Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Company Size</label>
+                  <select class="form-control">
+                    <option value="">— Select —</option>
+                    <option>Solo / Startup</option><option>2–10 employees</option><option>11–50 employees</option><option>51–200 employees</option><option>201–1,000 employees</option><option>1,000+ employees</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Budget Range</label>
+                <select class="form-control">
+                  <option value="">— Select Budget Range —</option>
+                  <option>Under $5,000</option><option>$5,000–$15,000</option><option>$15,000–$50,000</option><option>$50,000–$150,000</option><option>$150,000+</option><option>To Be Discussed</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Lead Source</label>
+                <select class="form-control">
+                  <option value="">— How did you find SPC? —</option>
+                  <option>LinkedIn</option><option>Google Search</option><option>Referral</option><option>Conference / Event</option><option>SPC Website</option><option>Partner</option><option>Other</option>
+                </select>
+              </div>
+              <div class="form-group"><label class="form-label">Advisory Need Summary <span class="req">*</span></label><textarea class="form-control" required placeholder="Brief description of your advisory need…"></textarea></div>
+              <button type="submit" class="btn btn-primary form-submit btn-lg">Submit Lead</button>
+              <p class="form-note">🔒 Your information is treated as strictly confidential.</p>
+            </form>
+            <div class="form-success" id="lead-success"><div class="icon">✅</div><h4>Lead Registered</h4><p>Thank you. An SPC advisor will reach out within 24 hours.</p><div class="inquiry-num" id="lead-num"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding:40px 0">
+        <div class="footer-copy">© 2025 Slimani Precision Consulting (SPC). All rights reserved.</div>
+        <div class="footer-legal"><a>Privacy</a><a>Terms</a><a>Legal Notice</a></div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════
+     PAGE: CLIENT PORTAL
+══════════════════════════════════════════════════════ -->
+<div id="page-portal" class="page">
+  <div class="portal-hero">
+    <div class="container">
+      <span class="section-label" style="color:var(--c-gold)">Client Portal</span>
+      <h1 class="display-xl" style="color:#fff;margin-bottom:16px">SPC Client Portal</h1>
+      <p style="color:rgba(255,255,255,.65);max-width:540px;line-height:1.75">Secure access to your engagement documents, deliverables, and advisory communications.</p>
+    </div>
+  </div>
+  <section class="section">
+    <div class="container">
+      <div class="portal-features" style="margin-bottom:60px">
+        <div class="pf-card"><div class="pf-icon">📁</div><div class="pf-title">Document Management</div><div class="pf-desc">Access all your engagement deliverables, reports, frameworks and policies in one secure location.</div></div>
+        <div class="pf-card"><div class="pf-icon">📤</div><div class="pf-title">Document Upload</div><div class="pf-desc">Securely submit documents, data and materials required for your advisory engagement.</div></div>
+        <div class="pf-card"><div class="pf-icon">💬</div><div class="pf-title">Advisor Messaging</div><div class="pf-desc">Direct communication channel with your assigned SPC advisory team.</div></div>
+        <div class="pf-card"><div class="pf-icon">📊</div><div class="pf-title">Engagement Tracking</div><div class="pf-desc">Monitor the progress of your advisory mandates, milestones and deliverable timelines.</div></div>
+        <div class="pf-card"><div class="pf-icon">📅</div><div class="pf-title">Consultation Scheduling</div><div class="pf-desc">Book and manage consultation sessions with your advisory team.</div></div>
+        <div class="pf-card"><div class="pf-icon">🔒</div><div class="pf-title">Secure & Confidential</div><div class="pf-desc">Enterprise-grade security with strict confidentiality protocols for all client data.</div></div>
+      </div>
+
+      <div class="portal-login-card">
+        <div class="portal-login-title">Client Login</div>
+        <div class="portal-login-sub">Access your SPC engagement portal with your client credentials.</div>
+        <form onsubmit="portalLogin(event)">
+          <div class="form-group"><label class="form-label">Client Email <span class="req">*</span></label><input class="form-control" type="email" required placeholder="your@email.com"/></div>
+          <div class="form-group"><label class="form-label">Engagement Reference <span class="req">*</span></label><input class="form-control" type="text" required placeholder="SPC-2025-XXXX"/></div>
+          <div class="form-group"><label class="form-label">Password <span class="req">*</span></label><input class="form-control" type="password" required placeholder="••••••••"/></div>
+          <button type="submit" class="btn btn-primary form-submit">Access Portal</button>
+        </form>
+        <p style="text-align:center;margin-top:20px;font-size:.82rem;color:var(--c-text-mid)">Don't have access? <span style="color:var(--c-blue);cursor:pointer;font-weight:600" onclick="showPage('contact')">Contact your advisor →</span></p>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding:40px 0">
+        <div class="footer-copy">© 2025 Slimani Precision Consulting (SPC). All rights reserved.</div>
+        <a class="btn btn-gold btn-sm" onclick="showPage('contact')">Book Consultation</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+
+<!-- ════════════════════════ JAVASCRIPT ════════════════════════ -->
+<script>
+/* ═══ SERVICE DATA ═══════════════════════════════════════════ */
+const DIVISIONS = [
+  {
+    id:0, icon:'⚖️', title:'Division 1 — Legal Advisory', range:'Services 1–200',
+    desc:'Contract services, corporate law, employment, regulatory advisory, intellectual property, legal due diligence, structuring and dispute prevention.',
+    count:'200+',
+    families:[
+      { name:'Contract Services (1–40)', services:[
+        {code:'LEG-CON-001',name:'NDA Drafting',problem:'Client needs confidentiality protection',deliverable:'Draft NDA',pricing:'Fixed fee'},
+        {code:'LEG-CON-002',name:'Mutual NDA Drafting',problem:'Two parties sharing sensitive data',deliverable:'Mutual NDA',pricing:'Fixed fee'},
+        {code:'LEG-CON-004',name:'Supplier Contract Drafting',problem:'Supplier risk exposure',deliverable:'Supplier agreement',pricing:'Fixed fee'},
+        {code:'LEG-CON-005',name:'Customer Contract Drafting',problem:'Client relationship protection',deliverable:'Customer agreement',pricing:'Fixed fee'},
+        {code:'LEG-CON-006',name:'Service Agreement Drafting',problem:'Service obligations unclear',deliverable:'Service contract',pricing:'Fixed fee'},
+        {code:'LEG-CON-007',name:'Consulting Agreement Drafting',problem:'Consultant engagement risk',deliverable:'Consulting contract',pricing:'Fixed fee'},
+        {code:'LEG-CON-010',name:'Partnership Agreement Drafting',problem:'Partner obligations undefined',deliverable:'Partnership agreement',pricing:'Fixed fee'},
+        {code:'LEG-CON-011',name:'Joint Venture Agreement',problem:'JV governance risk',deliverable:'JV agreement',pricing:'Fixed fee'},
+        {code:'LEG-CON-012',name:'Licensing Agreement Drafting',problem:'IP usage risk',deliverable:'License agreement',pricing:'Fixed fee'},
+        {code:'LEG-CON-021',name:'Contract Review',problem:'Third-party contract risk',deliverable:'Review memo + redline',pricing:'Hourly / Fixed'},
+        {code:'LEG-CON-026',name:'Contract Redlining',problem:'Negotiate clauses',deliverable:'Redline version',pricing:'Hourly'},
+        {code:'LEG-CON-040',name:'Contract Portfolio Audit',problem:'Multiple contract risk exposure',deliverable:'Audit report',pricing:'Project fee'},
+      ]},
+      { name:'Corporate Legal Services (41–80)', services:[
+        {code:'LEG-COR-041',name:'Company Incorporation Advisory',problem:'Client needs to legally establish a company',deliverable:'Incorporation advisory memo',pricing:'Fixed fee'},
+        {code:'LEG-COR-043',name:'Articles of Association Drafting',problem:'Governance rules missing',deliverable:'Articles of Association',pricing:'Fixed fee'},
+        {code:'LEG-COR-044',name:'Shareholder Agreement Drafting',problem:'Shareholder rights unclear',deliverable:'Shareholder agreement',pricing:'Premium fixed'},
+        {code:'LEG-COR-047',name:'Corporate Governance Setup',problem:'Governance framework absent',deliverable:'Governance package',pricing:'Project fee'},
+        {code:'LEG-COR-055',name:'Subsidiary Setup Advisory',problem:'Group expansion complexity',deliverable:'Subsidiary setup file',pricing:'Project fee'},
+        {code:'LEG-COR-056',name:'Holding Structure Advisory',problem:'Group structure inefficient',deliverable:'Structuring memo',pricing:'Premium fixed'},
+        {code:'LEG-COR-065',name:'Corporate Dissolution Advisory',problem:'Need to close company',deliverable:'Dissolution package',pricing:'Project fee'},
+      ]}
+    ]
+  },
+  {
+    id:1, icon:'🛡️', title:'Division 2 — Compliance & Risk', range:'Services 201–400',
+    desc:'AML/KYC, FATF compliance, regulatory monitoring, internal controls, enterprise risk management, data protection and compliance audit.',
+    count:'200+',
+    families:[
+      { name:'Regulatory Compliance Services (201–240)', services:[
+        {code:'COM-REG-201',name:'Regulatory Compliance Assessment',problem:'Client unsure of legal obligations',deliverable:'Compliance assessment report',pricing:'Fixed fee'},
+        {code:'COM-REG-202',name:'Regulatory Gap Analysis',problem:'Existing operations may be non-compliant',deliverable:'Gap analysis report',pricing:'Fixed fee'},
+        {code:'COM-REG-203',name:'Compliance Framework Design',problem:'No formal compliance system',deliverable:'Compliance framework',pricing:'Project fee'},
+        {code:'COM-REG-204',name:'Regulatory Monitoring Service',problem:'Laws and regulations change frequently',deliverable:'Monitoring alerts + reports',pricing:'Monthly retainer'},
+        {code:'COM-REG-207',name:'Compliance Manual Development',problem:'Teams lack compliance guidance',deliverable:'Compliance manual',pricing:'Project fee'},
+        {code:'COM-REG-213',name:'Internal Compliance Audit',problem:'Compliance controls untested',deliverable:'Audit report',pricing:'Project fee'},
+        {code:'COM-REG-232',name:'Regulatory Due Diligence',problem:'Transaction compliance risk',deliverable:'Due diligence report',pricing:'Premium fixed'},
+        {code:'COM-REG-240',name:'Regulatory Compliance Health Check',problem:'Hidden regulatory exposure',deliverable:'Full compliance review',pricing:'Project fee'},
+      ]},
+      { name:'AML / KYC / Financial Crime (241–280)', services:[
+        {code:'COM-AML-241',name:'AML Compliance Assessment',problem:'Client exposed to money laundering risk',deliverable:'AML assessment report',pricing:'Fixed fee'},
+        {code:'COM-AML-242',name:'AML Program Design',problem:'No AML control framework',deliverable:'AML program',pricing:'Project fee'},
+        {code:'COM-AML-243',name:'KYC Framework Setup',problem:'Customer due diligence process absent',deliverable:'KYC framework',pricing:'Project fee'},
+        {code:'COM-AML-246',name:'Sanctions Screening Framework',problem:'Exposure to sanctioned entities',deliverable:'Screening framework',pricing:'Fixed fee'},
+        {code:'COM-AML-248',name:'AML Risk Assessment',problem:'AML risks not mapped',deliverable:'Risk assessment report',pricing:'Fixed fee'},
+        {code:'COM-AML-253',name:'AML Policy Drafting',problem:'No AML internal rules',deliverable:'AML policy',pricing:'Fixed fee'},
+        {code:'COM-AML-256',name:'AML Independent Review',problem:'Need external AML validation',deliverable:'Independent review report',pricing:'Premium fixed'},
+      ]}
+    ]
+  },
+  {
+    id:2, icon:'🏛️', title:'Division 3 — Governance', range:'Services 401–600',
+    desc:'Board advisory, governance frameworks, corporate secretariat, committee structures, ethics programs, governance audits and effectiveness reviews.',
+    count:'200+',
+    families:[
+      { name:'Board & Corporate Governance (401–440)', services:[
+        {code:'GOV-BCG-401',name:'Corporate Governance Assessment',problem:'Governance structure is weak or unclear',deliverable:'Governance assessment report',pricing:'Project fee'},
+        {code:'GOV-BCG-402',name:'Board Governance Framework Design',problem:'Board roles and oversight undefined',deliverable:'Governance framework',pricing:'Project fee'},
+        {code:'GOV-BCG-403',name:'Board Charter Drafting',problem:'Board operating rules absent',deliverable:'Board charter',pricing:'Fixed fee'},
+        {code:'GOV-BCG-407',name:'Board Effectiveness Review',problem:'Board performance under question',deliverable:'Review report',pricing:'Premium fixed'},
+        {code:'GOV-BCG-412',name:'Board KPI Dashboard Design',problem:'Governance performance not measured',deliverable:'KPI dashboard',pricing:'Project fee'},
+        {code:'GOV-BCG-419',name:'Director Induction Program',problem:'New directors not onboarded properly',deliverable:'Induction toolkit',pricing:'Project fee'},
+        {code:'GOV-BCG-429',name:'Board Performance Evaluation',problem:'Board performance needs review',deliverable:'Evaluation report',pricing:'Premium fixed'},
+        {code:'GOV-BCG-437',name:'Governance Advisory Retainer',problem:'Ongoing governance support',deliverable:'Monthly advisory',pricing:'Monthly retainer'},
+        {code:'GOV-BCG-440',name:'Full Board Governance Package',problem:'Complete governance design needed',deliverable:'Full governance package',pricing:'Strategic fee'},
+      ]},
+      { name:'Corporate Secretariat Services (441–480)', services:[
+        {code:'GOV-CS-441',name:'Corporate Secretariat Setup',problem:'No formal secretariat structure',deliverable:'Secretariat operating framework',pricing:'Project fee'},
+        {code:'GOV-CS-444',name:'Board Minutes Drafting',problem:'Minutes inaccurate or delayed',deliverable:'Board minutes',pricing:'Per meeting'},
+        {code:'GOV-CS-454',name:'Annual General Meeting (AGM) Support',problem:'AGM process difficult to manage',deliverable:'AGM support package',pricing:'Project fee'},
+        {code:'GOV-CS-459',name:'Board Portal Administration',problem:'Board portal poorly managed',deliverable:'Portal admin support',pricing:'Retainer'},
+      ]}
+    ]
+  },
+  {
+    id:3, icon:'💰', title:'Division 4 — Finance & Accounting', range:'Services 601–800',
+    desc:'Bookkeeping, financial reporting, IFRS/GAAP compliance, financial modeling, budgeting, treasury and investment advisory.',
+    count:'200+',
+    families:[
+      { name:'Accounting & Bookkeeping (601–640)', services:[
+        {code:'FIN-AB-601',name:'Bookkeeping Setup Service',problem:'No structured accounting records',deliverable:'Accounting setup framework',pricing:'Project fee'},
+        {code:'FIN-AB-602',name:'Daily Bookkeeping Service',problem:'Transactions not recorded properly',deliverable:'Updated books',pricing:'Monthly retainer'},
+        {code:'FIN-AB-618',name:'Bank Reconciliation Service',problem:"Bank balances don't match books",deliverable:'Reconciliation report',pricing:'Monthly retainer'},
+        {code:'FIN-AB-636',name:'Outsourced Accounting Service',problem:'Client lacks internal accountants',deliverable:'Full accounting support',pricing:'Monthly retainer'},
+        {code:'FIN-AB-639',name:'Accounting Health Check',problem:'Hidden accounting weaknesses',deliverable:'Health check report',pricing:'Fixed fee'},
+        {code:'FIN-AB-640',name:'Full Accounting & Bookkeeping Package',problem:'End-to-end accounting management needed',deliverable:'Full package',pricing:'Strategic fee'},
+      ]},
+      { name:'Financial Reporting Services (641–680)', services:[
+        {code:'FIN-FR-641',name:'Monthly Financial Reporting',problem:'Management lacks monthly financial visibility',deliverable:'Monthly financial report',pricing:'Monthly retainer'},
+        {code:'FIN-FR-643',name:'Annual Financial Statements Preparation',problem:'Year-end financial statements not prepared',deliverable:'Financial statements',pricing:'Fixed fee'},
+        {code:'FIN-FR-649',name:'IFRS Financial Reporting Support',problem:'IFRS reporting expertise lacking',deliverable:'IFRS reporting package',pricing:'Premium fixed'},
+        {code:'FIN-FR-651',name:'Consolidated Financial Statements',problem:'Group reporting difficult',deliverable:'Consolidated statements',pricing:'Project fee'},
+        {code:'FIN-FR-663',name:'Investor Financial Reporting Pack',problem:'Investors need structured financial reports',deliverable:'Investor reporting pack',pricing:'Premium fixed'},
+      ]}
+    ]
+  },
+  {
+    id:4, icon:'🧾', title:'Division 5 — Tax & Fiscal Services', range:'Services 801–1000',
+    desc:'Tax compliance, VAT, tax planning, transfer pricing, fiscal optimization and cross-border tax structuring.',
+    count:'200+',
+    families:[
+      { name:'Tax Compliance Services (801–840)', services:[
+        {code:'TAX-TCS-801',name:'Corporate Tax Return Preparation',problem:'Corporate tax filings incomplete',deliverable:'Filed tax return package',pricing:'Fixed fee'},
+        {code:'TAX-TCS-803',name:'VAT Return Preparation',problem:'VAT returns inaccurate or delayed',deliverable:'VAT filing package',pricing:'Fixed fee'},
+        {code:'TAX-TCS-808',name:'Multi-Jurisdiction Tax Filing',problem:'Multiple country filings unmanaged',deliverable:'Consolidated filing package',pricing:'Premium fixed'},
+        {code:'TAX-TCS-816',name:'Tax Compliance Outsourcing',problem:'No internal tax team',deliverable:'Outsourced compliance service',pricing:'Monthly retainer'},
+        {code:'TAX-TCS-840',name:'Full Tax Compliance Package',problem:'End-to-end tax compliance support needed',deliverable:'Complete compliance package',pricing:'Strategic fee'},
+      ]},
+      { name:'Tax Planning & Optimization (841–880)', services:[
+        {code:'TAX-TPO-841',name:'Corporate Tax Planning Strategy',problem:'Tax burden too high',deliverable:'Tax optimization strategy',pricing:'Strategic fee'},
+        {code:'TAX-TPO-844',name:'Cross-Border Tax Planning',problem:'International tax exposure unmanaged',deliverable:'Cross-border tax structure',pricing:'Premium fixed'},
+        {code:'TAX-TPO-846',name:'Holding Company Tax Structuring',problem:'Group tax inefficient',deliverable:'Holding structure plan',pricing:'Premium fixed'},
+        {code:'TAX-TPO-854',name:'Tax Structure Redesign',problem:'Tax structure outdated',deliverable:'Redesigned tax model',pricing:'Strategic fee'},
+        {code:'TAX-TPO-866',name:'M&A Tax Structuring',problem:'Acquisition tax structure inefficient',deliverable:'M&A tax structure',pricing:'Premium fixed'},
+      ]}
+    ]
+  },
+  {
+    id:5, icon:'📋', title:'Division 6 — Legal & Corporate Services', range:'Services 1001–1200',
+    desc:'Corporate legal services, contracts, commercial law, employment law, intellectual property and regulatory legal advisory.',
+    count:'200+',
+    families:[
+      { name:'Corporate Legal Services (1001–1040)', services:[
+        {code:'LEG-CLS-1001',name:'Company Incorporation Services',problem:'Business not legally established',deliverable:'Incorporation package',pricing:'Fixed fee'},
+        {code:'LEG-CLS-1002',name:'Corporate Structuring Advisory',problem:'Legal structure inefficient',deliverable:'Corporate structure plan',pricing:'Premium fixed'},
+        {code:'LEG-CLS-1005',name:'Corporate Secretarial Services',problem:'Legal corporate records unmanaged',deliverable:'Secretarial compliance package',pricing:'Monthly retainer'},
+        {code:'LEG-CLS-1010',name:'Legal Entity Management',problem:'Multiple entities unmanaged',deliverable:'Entity management framework',pricing:'Premium retainer'},
+        {code:'LEG-CLS-1028',name:'Corporate Legal Health Check',problem:'Hidden legal risks',deliverable:'Health check report',pricing:'Fixed fee'},
+        {code:'LEG-CLS-1040',name:'Full Corporate Legal Services Package',problem:'End-to-end corporate legal support needed',deliverable:'Complete package',pricing:'Strategic fee'},
+      ]},
+      { name:'Contracts & Commercial Law (1041–1080)', services:[
+        {code:'LEG-CCL-1041',name:'Commercial Contract Drafting',problem:'Business agreements not legally documented',deliverable:'Drafted contract',pricing:'Fixed fee'},
+        {code:'LEG-CCL-1042',name:'Contract Review & Risk Analysis',problem:'Contract risks hidden',deliverable:'Review report with legal comments',pricing:'Fixed fee'},
+        {code:'LEG-CCL-1043',name:'Contract Negotiation Support',problem:'Poor negotiation exposes business',deliverable:'Negotiation strategy & legal support',pricing:'Premium fixed'},
+        {code:'LEG-CCL-1059',name:'Contract Template Library Design',problem:'No standardized contracts',deliverable:'Contract templates library',pricing:'Project fee'},
+        {code:'LEG-CCL-1064',name:'Contract Lifecycle Management Setup',problem:'Contracts poorly managed',deliverable:'CLM framework',pricing:'Project fee'},
+      ]}
+    ]
+  },
+  {
+    id:6, icon:'👥', title:'Division 7 — HR & Talent Services', range:'Services 1201–1400',
+    desc:'HR strategy, workforce planning, organizational design, talent acquisition, compensation systems, performance management and HR transformation.',
+    count:'200+',
+    families:[
+      { name:'HR Strategy & Workforce Planning (1201–1240)', services:[
+        {code:'HR-SOW-1201',name:'HR Strategy Assessment',problem:'HR function lacks strategic direction',deliverable:'HR diagnostic report',pricing:'Fixed fee'},
+        {code:'HR-SOW-1202',name:'HR Transformation Roadmap',problem:'HR operations outdated',deliverable:'Transformation roadmap',pricing:'Premium fixed'},
+        {code:'HR-SOW-1205',name:'Organization Design Advisory',problem:'Structure inefficient',deliverable:'Organization design blueprint',pricing:'Premium fixed'},
+        {code:'HR-SOW-1209',name:'Competency Framework Design',problem:'Skills expectations unclear',deliverable:'Competency framework',pricing:'Premium fixed'},
+        {code:'HR-SOW-1212',name:'Succession Workforce Risk Assessment',problem:'Critical roles at risk',deliverable:'Succession risk report',pricing:'Premium fixed'},
+        {code:'HR-SOW-1221',name:'Future of Work Advisory',problem:'Workforce model outdated',deliverable:'Future workforce strategy',pricing:'Strategic fee'},
+        {code:'HR-SOW-1240',name:'Full HR Strategy & Workforce Planning Package',problem:'End-to-end HR strategy support needed',deliverable:'Complete package',pricing:'Strategic fee'},
+      ]},
+      { name:'Talent Acquisition & Employer Branding (1241–1280)', services:[
+        {code:'HR-TAR-1241',name:'Recruitment Strategy Assessment',problem:'Hiring process inefficient',deliverable:'Recruitment diagnostic report',pricing:'Fixed fee'},
+        {code:'HR-TAR-1245',name:'Executive Search Support',problem:'Leadership roles hard to fill',deliverable:'Executive candidate shortlist',pricing:'Success fee'},
+        {code:'HR-TAR-1248',name:'Recruitment Process Outsourcing (RPO)',problem:'Internal hiring team overloaded',deliverable:'Managed recruitment service',pricing:'Monthly retainer'},
+        {code:'HR-TAR-1256',name:'Employer Branding Strategy',problem:'Employer reputation weak',deliverable:'Employer brand strategy',pricing:'Premium fixed'},
+        {code:'HR-TAR-1262',name:'Diversity Hiring Strategy',problem:'Hiring diversity goals unmet',deliverable:'Diversity recruitment strategy',pricing:'Premium fixed'},
+      ]}
+    ]
+  },
+  {
+    id:7, icon:'💻', title:'Division 8 — Technology, Digital & IT Services', range:'Services 1401–1600',
+    desc:'IT strategy, digital transformation, enterprise architecture, software development, cybersecurity governance and data strategy.',
+    count:'200+',
+    families:[
+      { name:'IT Strategy & Digital Transformation (1401–1440)', services:[
+        {code:'IT-SDE-1401',name:'IT Strategy Assessment',problem:'IT lacks business alignment',deliverable:'IT diagnostic report',pricing:'Fixed fee'},
+        {code:'IT-SDE-1402',name:'Digital Transformation Roadmap',problem:'Digital initiatives fragmented',deliverable:'Transformation roadmap',pricing:'Strategic fee'},
+        {code:'IT-SDE-1404',name:'Enterprise Architecture Design',problem:'Systems architecture fragmented',deliverable:'Enterprise architecture blueprint',pricing:'Strategic fee'},
+        {code:'IT-SDE-1409',name:'IT Governance Framework',problem:'IT governance weak',deliverable:'Governance framework',pricing:'Fixed fee'},
+        {code:'IT-SDE-1426',name:'Cloud Transformation Strategy',problem:'Cloud adoption fragmented',deliverable:'Cloud roadmap',pricing:'Strategic fee'},
+        {code:'IT-SDE-1430',name:'Enterprise Automation Strategy',problem:'Automation initiatives fragmented',deliverable:'Automation roadmap',pricing:'Strategic fee'},
+        {code:'IT-SDE-1440',name:'Full IT Strategy & Digital Transformation Package',problem:'End-to-end IT strategy support needed',deliverable:'Complete package',pricing:'Strategic fee'},
+      ]},
+      { name:'Software Development & Digital Products (1441–1480)', services:[
+        {code:'IT-SDA-1441',name:'Software Product Discovery',problem:'Product requirements unclear',deliverable:'Discovery report & backlog',pricing:'Fixed fee'},
+        {code:'IT-SDA-1443',name:'Web Application Development',problem:'Need custom web solution',deliverable:'Functional web application',pricing:'Project fee'},
+        {code:'IT-SDA-1444',name:'Mobile App Development',problem:'Need custom mobile application',deliverable:'Mobile application',pricing:'Project fee'},
+        {code:'IT-SDA-1451',name:'UX/UI Design Services',problem:'Poor user experience',deliverable:'UX/UI design package',pricing:'Premium fixed'},
+        {code:'IT-SDA-1457',name:'QA Testing Services',problem:'Software quality issues',deliverable:'Test reports',pricing:'Project fee'},
+      ]}
+    ]
+  },
+  {
+    id:8, icon:'🌐', title:'Division 9 — Legal, Governance & Compliance Services', range:'Services 1561–1700',
+    desc:'Corporate legal structuring, business formation, M&A support, international expansion, contracts and compliance services.',
+    count:'140+',
+    families:[
+      { name:'Corporate Legal & Business Structuring (1561–1600)', services:[
+        {code:'LEG-CID-1561',name:'Business Incorporation Advisory',problem:'Company formation unclear',deliverable:'Incorporation package',pricing:'Fixed fee'},
+        {code:'LEG-CID-1562',name:'Corporate Structuring Advisory',problem:'Business structure inefficient',deliverable:'Structuring roadmap',pricing:'Strategic fee'},
+        {code:'LEG-CID-1565',name:'Joint Venture Structuring Advisory',problem:'JV structure risky',deliverable:'JV framework',pricing:'Premium fixed'},
+        {code:'LEG-CID-1572',name:'Mergers Advisory',problem:'Merger legal complexity high',deliverable:'Legal merger roadmap',pricing:'Strategic fee'},
+        {code:'LEG-CID-1575',name:'Corporate Due Diligence',problem:'Legal liabilities hidden',deliverable:'Due diligence report',pricing:'Premium fixed'},
+        {code:'LEG-CID-1591',name:'Cross-Border Entity Structuring',problem:'International structure complex',deliverable:'Structuring package',pricing:'Premium fixed'},
+        {code:'LEG-CID-1600',name:'Full Corporate Legal Structuring Package',problem:'End-to-end legal structuring support',deliverable:'Complete package',pricing:'Strategic fee'},
+      ]},
+      { name:'Contracts, Commercial Legal & Documentation (1601–1640)', services:[
+        {code:'LEG-CID-1601',name:'Commercial Contract Drafting',problem:'Business agreements not formalized',deliverable:'Draft contract',pricing:'Fixed fee'},
+        {code:'LEG-CID-1602',name:'Contract Review & Risk Analysis',problem:'Contract risks hidden',deliverable:'Risk-marked review report',pricing:'Fixed fee'},
+        {code:'LEG-CID-1610',name:'Franchise Agreement Drafting',problem:'Franchise model unstructured',deliverable:'Draft agreement',pricing:'Premium fixed'},
+        {code:'LEG-CID-1612',name:'SaaS Contract Drafting',problem:'Software service terms incomplete',deliverable:'Draft SaaS contract',pricing:'Premium fixed'},
+        {code:'LEG-CID-1617',name:'Contract Lifecycle Management Advisory',problem:'Contract processes inefficient',deliverable:'CLM roadmap',pricing:'Strategic fee'},
+      ]}
+    ]
+  },
+  {
+    id:9, icon:'🌱', title:'Division 10 — Specialized Sector Advisory', range:'Services 1701–1900',
+    desc:'Agriculture, healthcare, energy, manufacturing, infrastructure and sector-specific advisory tailored to each industry\'s unique requirements.',
+    count:'200+',
+    families:[
+      { name:'Agriculture, Agribusiness & Food Systems (1701–1740)', services:[
+        {code:'AGR-CID-1701',name:'Agricultural Feasibility Study',problem:'Farm/agri project viability unclear',deliverable:'Feasibility study report',pricing:'Fixed fee'},
+        {code:'AGR-CID-1702',name:'Farm Business Plan Development',problem:'Agricultural investment unstructured',deliverable:'Bankable business plan',pricing:'Fixed fee'},
+        {code:'AGR-CID-1703',name:'Crop Production Advisory',problem:'Crop yield performance weak',deliverable:'Crop improvement roadmap',pricing:'Monthly retainer'},
+        {code:'AGR-CID-1712',name:'Precision Agriculture Advisory',problem:'Data-driven farming absent',deliverable:'Precision agriculture framework',pricing:'Strategic fee'},
+        {code:'AGR-CID-1726',name:'Agri ESG / Sustainability Advisory',problem:'Sustainability requirements unclear',deliverable:'ESG framework',pricing:'Premium fixed'},
+        {code:'AGR-CID-1729',name:'Agribusiness Investment Advisory',problem:'Agricultural investment poorly structured',deliverable:'Investment advisory report',pricing:'Premium fixed'},
+        {code:'AGR-CID-1740',name:'Full Agriculture & Agribusiness Support Package',problem:'End-to-end sector support needed',deliverable:'Complete package',pricing:'Strategic fee'},
+      ]},
+      { name:'Healthcare, Medical & Life Sciences (1741–1780)', services:[
+        {code:'HLT-CID-1741',name:'Healthcare Feasibility Study',problem:'Medical project viability unclear',deliverable:'Feasibility study report',pricing:'Fixed fee'},
+        {code:'HLT-CID-1742',name:'Clinic / Hospital Business Plan',problem:'Healthcare investment unstructured',deliverable:'Bankable business plan',pricing:'Fixed fee'},
+        {code:'HLT-CID-1748',name:'Healthcare Digitalization Advisory',problem:'Medical administration manual',deliverable:'Digital roadmap',pricing:'Strategic fee'},
+        {code:'HLT-CID-1752',name:'Quality & Accreditation Advisory',problem:'Accreditation readiness weak',deliverable:'Accreditation roadmap',pricing:'Premium fixed'},
+        {code:'HLT-CID-1766',name:'Life Sciences Market Entry Advisory',problem:'Pharma / biotech market entry unclear',deliverable:'Entry strategy',pricing:'Premium fixed'},
+      ]}
+    ]
+  },
+  {
+    id:10, icon:'👔', title:'Division 11 — Executive, Board & Strategic Leadership', range:'Services 1901+',
+    desc:'CEO advisory, board support, succession planning, strategic transformation, innovation strategy and executive leadership development.',
+    count:'100+',
+    families:[
+      { name:'CEO, Board & Executive Office Advisory (1901–1940)', services:[
+        {code:'INF-CID-1901',name:'CEO Strategic Advisory',problem:'CEO needs external strategic thinking',deliverable:'Executive advisory package',pricing:'Monthly retainer'},
+        {code:'INF-CID-1903',name:'Board Advisory Services',problem:'Board governance/strategy weak',deliverable:'Board advisory package',pricing:'Premium retainer'},
+        {code:'INF-CID-1905',name:'Board Governance Assessment',problem:'Governance gaps unclear',deliverable:'Governance assessment report',pricing:'Premium fixed'},
+        {code:'INF-CID-1911',name:'Family Business Governance Advisory',problem:'Governance in family business weak',deliverable:'Governance framework',pricing:'Strategic fee'},
+        {code:'INF-CID-1912',name:'Succession Planning Advisory',problem:'Leadership continuity unclear',deliverable:'Succession roadmap',pricing:'Premium fixed'},
+        {code:'INF-CID-1923',name:'Crisis Leadership Advisory',problem:'Leadership response weak in crisis',deliverable:'Crisis command advisory',pricing:'Premium retainer'},
+        {code:'INF-CID-1930',name:'Strategic Advisory Retainer',problem:'Need ongoing strategic thinking',deliverable:'Monthly advisory',pricing:'Monthly retainer'},
+        {code:'INF-CID-1940',name:'Full CEO & Board Strategic Advisory Package',problem:'End-to-end executive support needed',deliverable:'Complete advisory package',pricing:'Strategic fee'},
+      ]},
+      { name:'Strategy, Transformation & Corporate Future (1941–1980)', services:[
+        {code:'INF-CID-1941',name:'Corporate Strategy Development',problem:'Company lacks strategic direction',deliverable:'Strategic plan',pricing:'Strategic fee'},
+        {code:'INF-CID-1943',name:'Growth Strategy Advisory',problem:'Growth plateauing',deliverable:'Growth roadmap',pricing:'Strategic fee'},
+        {code:'INF-CID-1952',name:'Enterprise Transformation Advisory',problem:'Enterprise change too complex',deliverable:'Transformation roadmap',pricing:'Strategic fee'},
+        {code:'INF-CID-1955',name:'Innovation Strategy Advisory',problem:'Innovation fragmented',deliverable:'Innovation roadmap',pricing:'Premium fixed'},
+        {code:'INF-CID-1959',name:'Digital Strategy Advisory',problem:'Digital direction unclear',deliverable:'Digital strategy roadmap',pricing:'Strategic fee'},
+        {code:'INF-CID-1961',name:'Sustainability Strategy Advisory',problem:'ESG strategy weak',deliverable:'Sustainability roadmap',pricing:'Premium fixed'},
+        {code:'INF-CID-1964',name:'Net-Zero Strategy Advisory',problem:'Net-zero commitment unstructured',deliverable:'Net-zero roadmap',pricing:'Strategic fee'},
+        {code:'INF-CID-1967',name:'Strategic Initiative PMO',problem:'Transformation initiatives unmanaged',deliverable:'PMO framework',pricing:'Monthly retainer'},
+      ]}
+    ]
+  }
+];
+
+/* Build division panels */
+function buildDivisionPanels() {
+  const container = document.getElementById('divisionPanels');
+  if (!container) return;
+  container.innerHTML = DIVISIONS.map((div,idx) => `
+    <div class="division-panel ${idx===0?'active':''}" id="divPanel${idx}">
+      <div class="division-intro">
+        <div>
+          <div class="di-title">${div.icon} ${div.title}</div>
+          <div class="di-desc">${div.desc}</div>
+        </div>
+        <div class="di-count">${div.count}<span>Services</span></div>
+      </div>
+      ${div.families.map(fam=>`
+        <h3 style="font-family:var(--font-display);font-size:1.1rem;margin:28px 0 16px;color:var(--c-text)">${fam.name}</h3>
+        <div class="service-cards">
+          ${fam.services.map(svc=>`
+            <div class="service-card" onclick="openServiceModal(${JSON.stringify(svc).replace(/"/g,'&quot;')})">
+              <span class="sc-code">${svc.code}</span>
+              <div class="sc-name">${svc.name}</div>
+              <div class="sc-problem">${svc.problem}</div>
+              <span class="sc-deliverable">📄 ${svc.deliverable}</span>
+              <div class="sc-footer">
+                <span class="sc-pricing">${svc.pricing}</span>
+                <span class="sc-arrow">→</span>
+              </div>
+            </div>
+          `).join('')}
+          <div class="service-card" style="background:linear-gradient(135deg,var(--c-blue-dark),var(--c-navy));border:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;min-height:140px" onclick="showPage('contact')">
+            <div style="font-size:1.5rem">📋</div>
+            <div style="color:rgba(255,255,255,.8);font-size:.85rem;font-weight:600">View All ${div.count} Services in This Division</div>
+            <span style="color:var(--c-gold);font-size:.78rem">Request Full Service Catalog →</span>
+          </div>
+        </div>
+      `).join('')}
+    </div>
+  `).join('');
+}
+
+function selectDivision(idx) {
+  const tabs = document.querySelectorAll('.div-tab');
+  const panels = document.querySelectorAll('.division-panel');
+  tabs.forEach((t,i)=>t.classList.toggle('active',i===idx));
+  panels.forEach((p,i)=>p.classList.toggle('active',i===idx));
+}
+
+function openServiceModal(svc) {
+  document.getElementById('modalContent').innerHTML = `
+    <div style="margin-bottom:8px"><span class="badge badge-blue">${svc.code}</span></div>
+    <h2 style="font-family:var(--font-display);font-size:1.5rem;margin-bottom:16px">${svc.name}</h2>
+    <div class="gold-line"></div>
+    <div style="display:grid;gap:16px;margin-bottom:24px">
+      <div style="padding:16px;background:var(--c-platinum);border-radius:var(--radius-sm)">
+        <div style="font-size:.72rem;font-weight:700;color:var(--c-text-light);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px">CLIENT PROBLEM</div>
+        <div style="font-size:.95rem;color:var(--c-text)">${svc.problem}</div>
+      </div>
+      <div style="padding:16px;background:rgba(26,77,184,.06);border:1px solid rgba(26,77,184,.15);border-radius:var(--radius-sm)">
+        <div style="font-size:.72rem;font-weight:700;color:var(--c-blue);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px">DELIVERABLE</div>
+        <div style="font-size:.95rem;color:var(--c-text)">📄 ${svc.deliverable}</div>
+      </div>
+      <div style="padding:16px;background:rgba(184,151,90,.08);border:1px solid rgba(184,151,90,.2);border-radius:var(--radius-sm)">
+        <div style="font-size:.72rem;font-weight:700;color:var(--c-gold);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px">PRICING MODEL</div>
+        <div style="font-size:.95rem;color:var(--c-text)">${svc.pricing}</div>
+      </div>
+    </div>
+    <button class="btn btn-gold" style="width:100%" onclick="closeModal();showPage('contact')">Request This Service</button>
+  `;
+  document.getElementById('serviceModal').classList.add('open');
+}
+
+function closeModal() {
+  document.getElementById('serviceModal').classList.remove('open');
+}
+
+/* ═══ PAGE NAVIGATION ══════════════════════════════════════ */
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const page = document.getElementById('page-'+id);
+  if(page) { page.classList.add('active'); window.scrollTo({top:0,behavior:'instant'}); }
+  document.querySelectorAll('.nav-link').forEach(l=>l.classList.toggle('active',l.textContent.toLowerCase().includes(id)));
+  if(id==='services') { buildDivisionPanels(); }
+  initCounters();
+  initFadeIn();
+}
+
+/* ═══ THEME ════════════════════════════════════════════════ */
+let dark = false;
+function toggleTheme() {
+  dark = !dark;
+  document.documentElement.setAttribute('data-theme', dark?'dark':'light');
+  document.querySelector('.theme-toggle').textContent = dark?'☀️':'🌙';
+}
+
+/* ═══ LANGUAGE ═════════════════════════════════════════════ */
+function setLang(l) {
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.toggle('active',b.textContent.replace(/\s/g,'')===l||(l==='ar'&&b.textContent.includes('عر'))));
+}
+
+/* ═══ MOBILE MENU ══════════════════════════════════════════ */
+function toggleMobile() {
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+
+/* ═══ SCROLL NAV ═══════════════════════════════════════════ */
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>60);
+});
+
+/* ═══ SEARCH ═══════════════════════════════════════════════ */
+function openSearch() {
+  document.getElementById('searchOverlay').classList.add('open');
+  document.getElementById('searchInput').focus();
+}
+function closeSearch() {
+  document.getElementById('searchOverlay').classList.remove('open');
+  document.getElementById('searchResults').innerHTML='';
+  document.getElementById('searchInput').value='';
+}
+function doSearch(q) {
+  const r = document.getElementById('searchResults');
+  if(q.length<2){r.innerHTML='';return;}
+  const q2=q.toLowerCase();
+  const results=[];
+  DIVISIONS.forEach((div,di)=>div.families.forEach(fam=>fam.services.forEach(svc=>{
+    if(svc.name.toLowerCase().includes(q2)||svc.code.toLowerCase().includes(q2)||svc.problem.toLowerCase().includes(q2)){
+      results.push({...svc,divName:div.title,divIdx:di});
+    }
+  })));
+  if(!results.length){r.innerHTML='<div class="sr-item"><div class="sr-name" style="color:rgba(255,255,255,.5)">No results found. Try different keywords.</div></div>';return;}
+  r.innerHTML=results.slice(0,8).map(s=>`
+    <div class="sr-item" onclick="closeSearch();showPage('services');selectDivision(${s.divIdx});openServiceModal(${JSON.stringify(s).replace(/"/g,'&quot;')})">
+      <div class="sr-code">${s.code}</div>
+      <div class="sr-name">${s.name}</div>
+      <div class="sr-div">${s.divName}</div>
+    </div>
+  `).join('');
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSearch();});
+
+/* ═══ FORMS ════════════════════════════════════════════════ */
+let inquiryCount = 1000 + Math.floor(Math.random()*999);
+function submitForm(e, type) {
+  e.preventDefault();
+  inquiryCount++;
+  const refNum = `SPC-2025-${String(inquiryCount).padStart(4,'0')}`;
+  const numEl = document.getElementById(`${type}-num`);
+  const successEl = document.getElementById(`${type}-success`);
+  if(numEl) numEl.textContent = `Reference: ${refNum}`;
+  if(successEl) successEl.classList.add('show');
+  e.target.style.display='none';
+}
+function switchFormTab(id, btn) {
+  document.querySelectorAll('.form-tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.form-content').forEach(f=>f.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('form-'+id).classList.add('active');
+}
+function submitNewsletter(e) {
+  e.preventDefault();
+  e.target.innerHTML='<span style="color:var(--c-blue);font-weight:600">✅ Subscribed! Thank you.</span>';
+}
+function portalLogin(e) {
+  e.preventDefault();
+  e.target.innerHTML='<div style="text-align:center;padding:20px;color:var(--c-text-mid)"><div style="font-size:2rem;margin-bottom:10px">🔑</div><p>Portal access is being set up. Please contact your SPC advisor for credentials.<br><br><span onclick="showPage(\'contact\')" style="color:var(--c-blue);cursor:pointer;font-weight:600">Contact Advisory Team →</span></p></div>';
+}
+
+/* ═══ PROJECTS FILTER ══════════════════════════════════════ */
+function filterProjects(cat, btn) {
+  document.querySelectorAll('.pf-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.project-card').forEach(c=>{
+    c.style.display = (cat==='all'||c.dataset.cat===cat)?'block':'none';
+  });
+}
+
+/* ═══ COUNTERS ═════════════════════════════════════════════ */
+function animateCounter(el) {
+  const target = +el.dataset.target;
+  const duration = 1800;
+  const step = target/Math.ceil(duration/16);
+  let current = 0;
+  const timer = setInterval(()=>{
+    current = Math.min(current+step, target);
+    el.textContent = Math.floor(current).toLocaleString();
+    if(current>=target) clearInterval(timer);
+  },16);
+}
+function initCounters() {
+  setTimeout(()=>{
+    document.querySelectorAll('.count-num').forEach(el=>{
+      if(!el.dataset.done && el.dataset.target) {
+        el.dataset.done='1';
+        animateCounter(el);
+      }
+    });
+  },300);
+}
+
+/* ═══ FADE IN OBSERVER ═════════════════════════════════════ */
+function initFadeIn() {
+  const obs = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');}});
+  },{threshold:.12});
+  document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+}
+
+/* ═══ INIT ═════════════════════════════════════════════════ */
+document.addEventListener('DOMContentLoaded',()=>{
+  initCounters();
+  initFadeIn();
+  // Close modal on overlay click
+  document.getElementById('serviceModal').addEventListener('click',function(e){if(e.target===this)closeModal();});
+  document.getElementById('searchOverlay').addEventListener('click',function(e){if(e.target===this)closeSearch();});
+});
+</script>
+</body>
+</html>
